@@ -1,4 +1,6 @@
 # Entries of the layer «publicos»; merge this file over the main configuration with `--overlay`
+# An entry whose source exists in several layers is defined in each of them; the highest layer that is present wins,
+# so the files of `secretos` replace the fake ones of `publicos` when both layers are on disk
 version: 1
 entries:
   aspnet:
@@ -17,6 +19,10 @@ entries:
     destination: ~/.bash_profile
     kind: file
     source: home/username/.bash_profile
+  bashrc:
+    destination: ~/.bashrc
+    kind: file
+    source: home/username/.bashrc
   bashrc-debian:
     destination: ~/.bashrc_debian
     kind: file
@@ -165,6 +171,14 @@ entries:
     destination: ~/.config/environment.d
     kind: dir
     source: home/username/.config/environment.d
+  config-espanso-config-default-yml:
+    destination: ~/.config/espanso/config/default.yml
+    kind: file
+    source: home/username/.config/espanso/config/default.yml
+  config-espanso-match-base-yml:
+    destination: ~/.config/espanso/match/base.yml
+    kind: file
+    source: home/username/.config/espanso/match/base.yml
   config-falkon:
     destination: ~/.config/falkon
     kind: dir
@@ -1081,6 +1095,10 @@ entries:
     destination: ~/.fonts
     kind: dir
     source: home/username/.fonts
+  gitconfig:
+    destination: ~/.gitconfig
+    kind: file
+    source: home/username/.gitconfig
   gitignore-global:
     destination: ~/.gitignore-global
     kind: file
@@ -2270,14 +2288,30 @@ install:
       args: [-L, /etc/httpd/modules]
     only: {distro: [arch]}
 
-# A profile with the entries of this layer alone; combine profiles with a comma, as in `--profile publicos,privados`
+# Profiles: one per layer, plus the groups below. Lists are replaced, never merged, when two files define the same name,
+# so a group that spans layers has one name per layer: `--profile piltover-publicos,piltover-privados,espanso`
 profiles:
+  astronomy:
+    include:
+    - claude-skills-lesson-summary-generator
+  espanso-publicos:
+    include:
+    - config-espanso-config-default-yml
+    - config-espanso-match-base-yml
+  kde:
+    include:
+    - claude-skills-lesson-summary-generator
+    - config-breezerc
+  piltover-publicos:
+    include:
+    - config-hypr
   publicos:
     include:
     - aspnet
     - bash-login
     - bash-logout
     - bash-profile
+    - bashrc
     - bashrc-debian
     - bundle
     - cargo
@@ -2315,6 +2349,8 @@ profiles:
     - config-emaildefaults
     - config-enchant
     - config-environment-d
+    - config-espanso-config-default-yml
+    - config-espanso-match-base-yml
     - config-falkon
     - config-fastfetch
     - config-fcitx
@@ -2544,6 +2580,7 @@ profiles:
     - docker
     - dotnet
     - fonts
+    - gitconfig
     - gitignore-global
     - gitkeep
     - gitmoji
