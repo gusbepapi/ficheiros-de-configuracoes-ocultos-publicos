@@ -1,0 +1,2251 @@
+# Entries of the layer «publicos»; merge this file over the main configuration with `--overlay`
+version: 1
+entries:
+  aspnet:
+    destination: ~/.aspnet
+    kind: dir
+    source: home/username/.aspnet
+  bash-login:
+    destination: ~/.bash_login
+    kind: file
+    source: home/username/.bash_login
+  bash-logout:
+    destination: ~/.bash_logout
+    kind: file
+    source: home/username/.bash_logout
+  bash-profile:
+    destination: ~/.bash_profile
+    kind: file
+    source: home/username/.bash_profile
+  bashrc-debian:
+    destination: ~/.bashrc_debian
+    kind: file
+    source: home/username/.bashrc_debian
+  bundle:
+    destination: ~/.bundle
+    kind: dir
+    source: home/username/.bundle
+  cargo:
+    destination: ~/.cargo
+    kind: dir
+    source: home/username/.cargo
+  claude-skills-import-memory:
+    destination: ~/.claude/skills/import-memory
+    kind: dir
+    source: home/username/.claude/skills/import-memory
+  claude-skills-lesson-summary-generator:
+    destination: ~/.claude/skills/lesson-summary-generator
+    kind: dir
+    source: home/username/.claude/skills/lesson-summary-generator
+  claude-skills-morning:
+    destination: ~/.claude/skills/morning
+    kind: dir
+    source: home/username/.claude/skills/morning
+  config-act:
+    destination: ~/.config/act
+    kind: dir
+    source: home/username/.config/act
+  config-activitywatch:
+    destination: ~/.config/activitywatch
+    kind: dir
+    source: home/username/.config/activitywatch
+  config-alacritty:
+    destination: ~/.config/alacritty
+    kind: dir
+    source: home/username/.config/alacritty
+  config-anyrun:
+    destination: ~/.config/anyrun
+    kind: dir
+    source: home/username/.config/anyrun
+  config-arkrc:
+    destination: ~/.config/arkrc
+    kind: file
+    source: home/username/.config/arkrc
+  config-autostart:
+    destination: ~/.config/autostart
+    kind: dir
+    source: home/username/.config/autostart
+  config-baloofileinformationrc:
+    destination: ~/.config/baloofileinformationrc
+    kind: file
+    source: home/username/.config/baloofileinformationrc
+  config-bleachbit:
+    destination: ~/.config/bleachbit
+    kind: dir
+    source: home/username/.config/bleachbit
+  config-breezerc:
+    destination: ~/.config/breezerc
+    kind: file
+    source: home/username/.config/breezerc
+  config-catfish:
+    destination: ~/.config/catfish
+    kind: dir
+    source: home/username/.config/catfish
+  config-chromium-preferences:
+    destination: ~/.config/chromium-preferences
+    kind: dir
+    source: home/username/.config/chromium-preferences
+  config-coc:
+    destination: ~/.config/coc
+    kind: dir
+    source: home/username/.config/coc
+  config-colorls:
+    destination: ~/.config/colorls
+    kind: dir
+    source: home/username/.config/colorls
+  config-colorpicker:
+    destination: ~/.config/colorpicker
+    kind: dir
+    source: home/username/.config/colorpicker
+  config-composer:
+    destination: ~/.config/composer
+    kind: dir
+    source: home/username/.config/composer
+  config-conky:
+    destination: ~/.config/conky
+    kind: dir
+    source: home/username/.config/conky
+  config-conky-manager-json:
+    destination: ~/.config/conky-manager.json
+    kind: file
+    source: home/username/.config/conky-manager.json
+  config-contour:
+    destination: ~/.config/contour
+    kind: dir
+    source: home/username/.config/contour
+  config-curlrc:
+    destination: ~/.config/curlrc
+    kind: file
+    source: home/username/.config/curlrc
+  config-czkawka:
+    destination: ~/.config/czkawka
+    kind: dir
+    source: home/username/.config/czkawka
+  config-dconf:
+    destination: ~/.config/dconf
+    kind: dir
+    source: home/username/.config/dconf
+  config-dharkael:
+    destination: ~/.config/Dharkael
+    kind: dir
+    source: home/username/.config/Dharkael
+  config-dialog:
+    destination: ~/.config/dialog
+    kind: dir
+    source: home/username/.config/dialog
+  config-dictionaries:
+    destination: ~/.config/dictionaries
+    kind: dir
+    source: home/username/.config/dictionaries
+  config-dolphinrc:
+    destination: ~/.config/dolphinrc
+    kind: file
+    source: home/username/.config/dolphinrc
+  config-dunst:
+    destination: ~/.config/dunst
+    kind: dir
+    source: home/username/.config/dunst
+  config-editor-settings:
+    destination: ~/.config/editor-settings
+    kind: dir
+    source: home/username/.config/editor-settings
+  config-efm-langserver:
+    destination: ~/.config/efm-langserver
+    kind: dir
+    source: home/username/.config/efm-langserver
+  config-emaildefaults:
+    destination: ~/.config/emaildefaults
+    kind: file
+    source: home/username/.config/emaildefaults
+  config-enchant:
+    destination: ~/.config/enchant
+    kind: dir
+    source: home/username/.config/enchant
+  config-environment-d:
+    destination: ~/.config/environment.d
+    kind: dir
+    source: home/username/.config/environment.d
+  config-falkon:
+    destination: ~/.config/falkon
+    kind: dir
+    source: home/username/.config/falkon
+  config-fastfetch:
+    destination: ~/.config/fastfetch
+    kind: dir
+    source: home/username/.config/fastfetch
+  config-fcitx:
+    destination: ~/.config/fcitx
+    kind: dir
+    source: home/username/.config/fcitx
+  config-fcitx5:
+    destination: ~/.config/fcitx5
+    kind: dir
+    source: home/username/.config/fcitx5
+  config-filelightrc:
+    destination: ~/.config/filelightrc
+    kind: file
+    source: home/username/.config/filelightrc
+  config-filetypesrc:
+    destination: ~/.config/filetypesrc
+    kind: file
+    source: home/username/.config/filetypesrc
+  config-fish:
+    destination: ~/.config/fish
+    kind: dir
+    source: home/username/.config/fish
+  config-fisher:
+    destination: ~/.config/fisher
+    kind: dir
+    source: home/username/.config/fisher
+  config-flags:
+    destination: ~/.config/flags
+    kind: dir
+    source: home/username/.config/flags
+  config-flashfocus:
+    destination: ~/.config/flashfocus
+    kind: dir
+    source: home/username/.config/flashfocus
+  config-flutter:
+    destination: ~/.config/flutter
+    kind: dir
+    source: home/username/.config/flutter
+  config-font-manager:
+    destination: ~/.config/font-manager
+    kind: dir
+    source: home/username/.config/font-manager
+  config-fontconfig:
+    destination: ~/.config/fontconfig
+    kind: dir
+    source: home/username/.config/fontconfig
+  config-fontforge-fontsopenatlastquit:
+    destination: ~/.config/fontforge/FontsOpenAtLastQuit
+    kind: file
+    source: home/username/.config/fontforge/FontsOpenAtLastQuit
+  config-fontforge-plugin:
+    destination: ~/.config/fontforge/plugin
+    kind: dir
+    source: home/username/.config/fontforge/plugin
+  config-gammastep:
+    destination: ~/.config/gammastep
+    kind: dir
+    source: home/username/.config/gammastep
+  config-geany:
+    destination: ~/.config/geany
+    kind: dir
+    source: home/username/.config/geany
+  config-glow:
+    destination: ~/.config/glow
+    kind: dir
+    source: home/username/.config/glow
+  config-go:
+    destination: ~/.config/go
+    kind: dir
+    source: home/username/.config/go
+  config-gtk-2-0:
+    destination: ~/.config/gtk-2.0
+    kind: dir
+    source: home/username/.config/gtk-2.0
+  config-gtk-3-0:
+    destination: ~/.config/gtk-3.0
+    kind: dir
+    source: home/username/.config/gtk-3.0
+  config-gtk-4-0:
+    destination: ~/.config/gtk-4.0
+    kind: dir
+    source: home/username/.config/gtk-4.0
+  config-gtkrc:
+    destination: ~/.config/gtkrc
+    kind: file
+    source: home/username/.config/gtkrc
+  config-gtkrc-2-0:
+    destination: ~/.config/gtkrc-2.0
+    kind: file
+    source: home/username/.config/gtkrc-2.0
+  config-gxkb:
+    destination: ~/.config/gxkb
+    kind: dir
+    source: home/username/.config/gxkb
+  config-htop:
+    destination: ~/.config/htop
+    kind: dir
+    source: home/username/.config/htop
+  config-hyfetch-json:
+    destination: ~/.config/hyfetch.json
+    kind: file
+    source: home/username/.config/hyfetch.json
+  config-hypr:
+    destination: ~/.config/hypr
+    kind: dir
+    source: home/username/.config/hypr
+  config-inkscape-cphistory-xml:
+    destination: ~/.config/inkscape/cphistory.xml
+    kind: file
+    source: home/username/.config/inkscape/cphistory.xml
+  config-inkscape-dialogs-state-ex-ini:
+    destination: ~/.config/inkscape/dialogs-state-ex.ini
+    kind: file
+    source: home/username/.config/inkscape/dialogs-state-ex.ini
+  config-inkscape-extensions:
+    destination: ~/.config/inkscape/extensions
+    kind: dir
+    source: home/username/.config/inkscape/extensions
+  config-inkscape-pages-csv:
+    destination: ~/.config/inkscape/pages.csv
+    kind: file
+    source: home/username/.config/inkscape/pages.csv
+  config-inkscape-palettes:
+    destination: ~/.config/inkscape/palettes
+    kind: dir
+    source: home/username/.config/inkscape/palettes
+  config-inkscape-preferences-xml:
+    destination: ~/.config/inkscape/preferences.xml
+    kind: file
+    source: home/username/.config/inkscape/preferences.xml
+  config-journee-storage-fontsizepreference-json:
+    destination: ~/.config/Journee/storage/fontSizePreference.json
+    kind: file
+    source: home/username/.config/Journee/storage/fontSizePreference.json
+  config-journee-window-state-json:
+    destination: ~/.config/Journee/window-state.json
+    kind: file
+    source: home/username/.config/Journee/window-state.json
+  config-kactivitymanagerdrc:
+    destination: ~/.config/kactivitymanagerdrc
+    kind: file
+    source: home/username/.config/kactivitymanagerdrc
+  config-kanshi:
+    destination: ~/.config/kanshi
+    kind: dir
+    source: home/username/.config/kanshi
+  config-katevirc:
+    destination: ~/.config/katevirc
+    kind: file
+    source: home/username/.config/katevirc
+  config-kcharselectrc:
+    destination: ~/.config/kcharselectrc
+    kind: file
+    source: home/username/.config/kcharselectrc
+  config-kcminputrc:
+    destination: ~/.config/kcminputrc
+    kind: file
+    source: home/username/.config/kcminputrc
+  config-kconf-updaterc:
+    destination: ~/.config/kconf_updaterc
+    kind: file
+    source: home/username/.config/kconf_updaterc
+  config-kde-org:
+    destination: ~/.config/kde.org
+    kind: dir
+    source: home/username/.config/kde.org
+  config-kdeconnect-config:
+    destination: ~/.config/kdeconnect/config
+    kind: file
+    source: home/username/.config/kdeconnect/config
+  config-kded5rc:
+    destination: ~/.config/kded5rc
+    kind: file
+    source: home/username/.config/kded5rc
+  config-kded6rc:
+    destination: ~/.config/kded6rc
+    kind: file
+    source: home/username/.config/kded6rc
+  config-kdedefaults:
+    destination: ~/.config/kdedefaults
+    kind: dir
+    source: home/username/.config/kdedefaults
+  config-kdeglobals:
+    destination: ~/.config/kdeglobals
+    kind: file
+    source: home/username/.config/kdeglobals
+  config-kdesurc:
+    destination: ~/.config/kdesurc
+    kind: file
+    source: home/username/.config/kdesurc
+  config-keditfiletyperc:
+    destination: ~/.config/keditfiletyperc
+    kind: file
+    source: home/username/.config/keditfiletyperc
+  config-kfontviewrc:
+    destination: ~/.config/kfontviewrc
+    kind: file
+    source: home/username/.config/kfontviewrc
+  config-kglobalshortcutsrc:
+    destination: ~/.config/kglobalshortcutsrc
+    kind: file
+    source: home/username/.config/kglobalshortcutsrc
+  config-khal:
+    destination: ~/.config/khal
+    kind: dir
+    source: home/username/.config/khal
+  config-khard:
+    destination: ~/.config/khard
+    kind: dir
+    source: home/username/.config/khard
+  config-kiorc:
+    destination: ~/.config/kiorc
+    kind: file
+    source: home/username/.config/kiorc
+  config-kitty:
+    destination: ~/.config/kitty
+    kind: dir
+    source: home/username/.config/kitty
+  config-klanguageoverridesrc:
+    destination: ~/.config/klanguageoverridesrc
+    kind: file
+    source: home/username/.config/klanguageoverridesrc
+  config-kmenueditrc:
+    destination: ~/.config/kmenueditrc
+    kind: file
+    source: home/username/.config/kmenueditrc
+  config-konsolerc:
+    destination: ~/.config/konsolerc
+    kind: file
+    source: home/username/.config/konsolerc
+  config-konsolesshconfig:
+    destination: ~/.config/konsolesshconfig
+    kind: file
+    source: home/username/.config/konsolesshconfig
+  config-krunnerrc:
+    destination: ~/.config/krunnerrc
+    kind: file
+    source: home/username/.config/krunnerrc
+  config-krusaderrc:
+    destination: ~/.config/krusaderrc
+    kind: file
+    source: home/username/.config/krusaderrc
+  config-kscreenlockerrc:
+    destination: ~/.config/kscreenlockerrc
+    kind: file
+    source: home/username/.config/kscreenlockerrc
+  config-kservicemenurc:
+    destination: ~/.config/kservicemenurc
+    kind: file
+    source: home/username/.config/kservicemenurc
+  config-ktimezonedrc:
+    destination: ~/.config/ktimezonedrc
+    kind: file
+    source: home/username/.config/ktimezonedrc
+  config-kvantum:
+    destination: ~/.config/Kvantum
+    kind: dir
+    source: home/username/.config/Kvantum
+  config-kwin-dialogsrc:
+    destination: ~/.config/kwin_dialogsrc
+    kind: file
+    source: home/username/.config/kwin_dialogsrc
+  config-kwin-rules-dialogrc:
+    destination: ~/.config/kwin_rules_dialogrc
+    kind: file
+    source: home/username/.config/kwin_rules_dialogrc
+  config-kwinoutputconfig-json:
+    destination: ~/.config/kwinoutputconfig.json
+    kind: file
+    source: home/username/.config/kwinoutputconfig.json
+  config-kwinqtcurverc:
+    destination: ~/.config/kwinqtcurverc
+    kind: file
+    source: home/username/.config/kwinqtcurverc
+  config-kwinrc:
+    destination: ~/.config/kwinrc
+    kind: file
+    source: home/username/.config/kwinrc
+  config-kwinrulesrc:
+    destination: ~/.config/kwinrulesrc
+    kind: file
+    source: home/username/.config/kwinrulesrc
+  config-kxkbrc:
+    destination: ~/.config/kxkbrc
+    kind: file
+    source: home/username/.config/kxkbrc
+  config-latexmk:
+    destination: ~/.config/latexmk
+    kind: dir
+    source: home/username/.config/latexmk
+  config-libfm:
+    destination: ~/.config/libfm
+    kind: dir
+    source: home/username/.config/libfm
+  config-libreoffice-4-user-autotext:
+    destination: ~/.config/libreoffice/4/user/autotext
+    kind: dir
+    source: home/username/.config/libreoffice/4/user/autotext
+  config-libreoffice-4-user-basic:
+    destination: ~/.config/libreoffice/4/user/basic
+    kind: dir
+    source: home/username/.config/libreoffice/4/user/basic
+  config-libreoffice-4-user-config:
+    destination: ~/.config/libreoffice/4/user/config
+    kind: dir
+    source: home/username/.config/libreoffice/4/user/config
+  config-libreoffice-4-user-database:
+    destination: ~/.config/libreoffice/4/user/database
+    kind: dir
+    source: home/username/.config/libreoffice/4/user/database
+  config-libreoffice-4-user-extensions:
+    destination: ~/.config/libreoffice/4/user/extensions
+    kind: dir
+    source: home/username/.config/libreoffice/4/user/extensions
+  config-libreoffice-4-user-gallery:
+    destination: ~/.config/libreoffice/4/user/gallery
+    kind: dir
+    source: home/username/.config/libreoffice/4/user/gallery
+  config-libreoffice-4-user-pack:
+    destination: ~/.config/libreoffice/4/user/pack
+    kind: dir
+    source: home/username/.config/libreoffice/4/user/pack
+  config-libreoffice-4-user-uno-packages:
+    destination: ~/.config/libreoffice/4/user/uno_packages
+    kind: dir
+    source: home/username/.config/libreoffice/4/user/uno_packages
+  config-libvirt:
+    destination: ~/.config/libvirt
+    kind: dir
+    source: home/username/.config/libvirt
+  config-linopen:
+    destination: ~/.config/linopen
+    kind: dir
+    source: home/username/.config/linopen
+  config-lutris:
+    destination: ~/.config/lutris
+    kind: dir
+    source: home/username/.config/lutris
+  config-mako:
+    destination: ~/.config/mako
+    kind: dir
+    source: home/username/.config/mako
+  config-micro:
+    destination: ~/.config/micro
+    kind: dir
+    source: home/username/.config/micro
+  config-microsoft-edge-dev-conf:
+    destination: ~/.config/microsoft-edge-dev.conf
+    kind: file
+    source: home/username/.config/microsoft-edge-dev.conf
+  config-mimeapps-list:
+    destination: ~/.config/mimeapps.list
+    kind: file
+    source: home/username/.config/mimeapps.list
+  config-mimeo:
+    destination: ~/.config/mimeo
+    kind: dir
+    source: home/username/.config/mimeo
+  config-mise:
+    destination: ~/.config/mise
+    kind: dir
+    source: home/username/.config/mise
+  config-mpv:
+    destination: ~/.config/mpv
+    kind: dir
+    source: home/username/.config/mpv
+  config-nano:
+    destination: ~/.config/nano
+    kind: dir
+    source: home/username/.config/nano
+  config-netum-capture:
+    destination: ~/.config/netum-capture
+    kind: dir
+    source: home/username/.config/netum-capture
+  config-networkmanager-dmenu:
+    destination: ~/.config/networkmanager-dmenu
+    kind: dir
+    source: home/username/.config/networkmanager-dmenu
+  config-nix:
+    destination: ~/.config/nix
+    kind: dir
+    source: home/username/.config/nix
+  config-nushell:
+    destination: ~/.config/nushell
+    kind: dir
+    source: home/username/.config/nushell
+  config-nvim:
+    destination: ~/.config/nvim
+    kind: dir
+    source: home/username/.config/nvim
+  config-nvimpager:
+    destination: ~/.config/nvimpager
+    kind: dir
+    source: home/username/.config/nvimpager
+  config-nwg-dock:
+    destination: ~/.config/nwg-dock
+    kind: dir
+    source: home/username/.config/nwg-dock
+  config-nwg-launchers:
+    destination: ~/.config/nwg-launchers
+    kind: dir
+    source: home/username/.config/nwg-launchers
+  config-nwg-panel:
+    destination: ~/.config/nwg-panel
+    kind: dir
+    source: home/username/.config/nwg-panel
+  config-obs-studio:
+    destination: ~/.config/obs-studio
+    kind: dir
+    source: home/username/.config/obs-studio
+  config-omf:
+    destination: ~/.config/omf
+    kind: dir
+    source: home/username/.config/omf
+  config-opera:
+    destination: ~/.config/opera
+    kind: dir
+    source: home/username/.config/opera
+  config-pacman:
+    destination: ~/.config/pacman
+    kind: dir
+    source: home/username/.config/pacman
+  config-pamac:
+    destination: ~/.config/pamac
+    kind: dir
+    source: home/username/.config/pamac
+  config-pavucontrol-ini:
+    destination: ~/.config/pavucontrol.ini
+    kind: file
+    source: home/username/.config/pavucontrol.ini
+  config-pcmanfm:
+    destination: ~/.config/pcmanfm
+    kind: dir
+    source: home/username/.config/pcmanfm
+  config-pcmanfm-qt:
+    destination: ~/.config/pcmanfm-qt
+    kind: dir
+    source: home/username/.config/pcmanfm-qt
+  config-php:
+    destination: ~/.config/php
+    kind: dir
+    source: home/username/.config/php
+  config-pinegrow:
+    destination: ~/.config/Pinegrow
+    kind: dir
+    source: home/username/.config/Pinegrow
+  config-pip:
+    destination: ~/.config/pip
+    kind: dir
+    source: home/username/.config/pip
+  config-plasma-calendar-holiday-regions:
+    destination: ~/.config/plasma_calendar_holiday_regions
+    kind: file
+    source: home/username/.config/plasma_calendar_holiday_regions
+  config-plasma-emojierrc:
+    destination: ~/.config/plasma.emojierrc
+    kind: file
+    source: home/username/.config/plasma.emojierrc
+  config-plasma-localerc:
+    destination: ~/.config/plasma-localerc
+    kind: file
+    source: home/username/.config/plasma-localerc
+  config-plasma-nm:
+    destination: ~/.config/plasma-nm
+    kind: file
+    source: home/username/.config/plasma-nm
+  config-plasma-org-kde-plasma-desktop-appletsrc:
+    destination: ~/.config/plasma-org.kde.plasma.desktop-appletsrc
+    kind: file
+    source: home/username/.config/plasma-org.kde.plasma.desktop-appletsrc
+  config-plasma-workspace:
+    destination: ~/.config/plasma-workspace
+    kind: dir
+    source: home/username/.config/plasma-workspace
+  config-plasmarc:
+    destination: ~/.config/plasmarc
+    kind: file
+    source: home/username/.config/plasmarc
+  config-plasmashellrc:
+    destination: ~/.config/plasmashellrc
+    kind: file
+    source: home/username/.config/plasmashellrc
+  config-poedit:
+    destination: ~/.config/poedit
+    kind: dir
+    source: home/username/.config/poedit
+  config-powerdevilrc:
+    destination: ~/.config/powerdevilrc
+    kind: file
+    source: home/username/.config/powerdevilrc
+  config-powerline-shell:
+    destination: ~/.config/powerline-shell
+    kind: dir
+    source: home/username/.config/powerline-shell
+  config-powermanagementprofilesrc:
+    destination: ~/.config/powermanagementprofilesrc
+    kind: file
+    source: home/username/.config/powermanagementprofilesrc
+  config-powershell:
+    destination: ~/.config/powershell
+    kind: dir
+    source: home/username/.config/powershell
+  config-pypoetry:
+    destination: ~/.config/pypoetry
+    kind: dir
+    source: home/username/.config/pypoetry
+  config-qalculate:
+    destination: ~/.config/qalculate
+    kind: dir
+    source: home/username/.config/qalculate
+  config-qt5ct:
+    destination: ~/.config/qt5ct
+    kind: dir
+    source: home/username/.config/qt5ct
+  config-qt6ct:
+    destination: ~/.config/qt6ct
+    kind: dir
+    source: home/username/.config/qt6ct
+  config-qtcurve:
+    destination: ~/.config/qtcurve
+    kind: dir
+    source: home/username/.config/qtcurve
+  config-qtemu:
+    destination: ~/.config/QtEmu
+    kind: dir
+    source: home/username/.config/QtEmu
+  config-quickshell-about-config-yaml:
+    destination: ~/.config/quickshell/about-config.yaml
+    kind: file
+    source: home/username/.config/quickshell/about-config.yaml
+  config-quickshell-archive:
+    destination: ~/.config/quickshell/archive
+    kind: dir
+    source: home/username/.config/quickshell/archive
+  config-quickshell-basic:
+    destination: ~/.config/quickshell/basic
+    kind: dir
+    source: home/username/.config/quickshell/basic
+  config-quickshell-components:
+    destination: ~/.config/quickshell/components
+    kind: dir
+    source: home/username/.config/quickshell/components
+  config-quickshell-menubar:
+    destination: ~/.config/quickshell/menubar
+    kind: dir
+    source: home/username/.config/quickshell/menubar
+  config-quickshell-tests-fastfetch-json:
+    destination: ~/.config/quickshell/tests/fastfetch.json
+    kind: file
+    source: home/username/.config/quickshell/tests/fastfetch.json
+  config-quickshell-tests-serial-number-helper:
+    destination: ~/.config/quickshell/tests/serial-number-helper
+    kind: file
+    source: home/username/.config/quickshell/tests/serial-number-helper
+  config-quickshell-tests-triggerprivilegedwindow-qml:
+    destination: ~/.config/quickshell/tests/TriggerPrivilegedWindow.qml
+    kind: file
+    source: home/username/.config/quickshell/tests/TriggerPrivilegedWindow.qml
+  config-rofi:
+    destination: ~/.config/rofi
+    kind: dir
+    source: home/username/.config/rofi
+  config-rstudio:
+    destination: ~/.config/rstudio
+    kind: dir
+    source: home/username/.config/rstudio
+  config-session:
+    destination: ~/.config/session
+    kind: dir
+    source: home/username/.config/session
+  config-shells-bash-01-exports:
+    destination: ~/.config/shells/bash/01-exports
+    kind: file
+    source: home/username/.config/shells/bash/01-exports
+  config-shells-bash-02-functions:
+    destination: ~/.config/shells/bash/02-functions
+    kind: file
+    source: home/username/.config/shells/bash/02-functions
+  config-shells-bash-03-aliases:
+    destination: ~/.config/shells/bash/03-aliases
+    kind: file
+    source: home/username/.config/shells/bash/03-aliases
+  config-shells-bash-05-projects:
+    destination: ~/.config/shells/bash/05-projects
+    kind: file
+    source: home/username/.config/shells/bash/05-projects
+  config-shells-bash-06-history:
+    destination: ~/.config/shells/bash/06-history
+    kind: file
+    source: home/username/.config/shells/bash/06-history
+  config-shells-bash-07-colours:
+    destination: ~/.config/shells/bash/07-colours
+    kind: file
+    source: home/username/.config/shells/bash/07-colours
+  config-shells-bash-08-translations:
+    destination: ~/.config/shells/bash/08-translations
+    kind: file
+    source: home/username/.config/shells/bash/08-translations
+  config-shells-fish-01-exports:
+    destination: ~/.config/shells/fish/01-exports
+    kind: file
+    source: home/username/.config/shells/fish/01-exports
+  config-shells-fish-02-functions:
+    destination: ~/.config/shells/fish/02-functions
+    kind: file
+    source: home/username/.config/shells/fish/02-functions
+  config-shells-fish-03-aliases:
+    destination: ~/.config/shells/fish/03-aliases
+    kind: file
+    source: home/username/.config/shells/fish/03-aliases
+  config-shells-fish-06-history:
+    destination: ~/.config/shells/fish/06-history
+    kind: file
+    source: home/username/.config/shells/fish/06-history
+  config-shells-fish-07-colours:
+    destination: ~/.config/shells/fish/07-colours
+    kind: file
+    source: home/username/.config/shells/fish/07-colours
+  config-shells-fish-08-translations:
+    destination: ~/.config/shells/fish/08-translations
+    kind: file
+    source: home/username/.config/shells/fish/08-translations
+  config-shells-fish-completions:
+    destination: ~/.config/shells/fish/completions
+    kind: dir
+    source: home/username/.config/shells/fish/completions
+  config-shells-fish-conf-d:
+    destination: ~/.config/shells/fish/conf.d
+    kind: dir
+    source: home/username/.config/shells/fish/conf.d
+  config-shells-fish-fishfile:
+    destination: ~/.config/shells/fish/fishfile
+    kind: file
+    source: home/username/.config/shells/fish/fishfile
+  config-shells-fish-functions:
+    destination: ~/.config/shells/fish/functions
+    kind: dir
+    source: home/username/.config/shells/fish/functions
+  config-shells-fish-init-fish:
+    destination: ~/.config/shells/fish/init.fish
+    kind: file
+    source: home/username/.config/shells/fish/init.fish
+  config-shells-nu-01-exports:
+    destination: ~/.config/shells/nu/01-exports
+    kind: file
+    source: home/username/.config/shells/nu/01-exports
+  config-shells-nu-02-functions:
+    destination: ~/.config/shells/nu/02-functions
+    kind: file
+    source: home/username/.config/shells/nu/02-functions
+  config-shells-nu-03-aliases:
+    destination: ~/.config/shells/nu/03-aliases
+    kind: file
+    source: home/username/.config/shells/nu/03-aliases
+  config-shells-nu-06-history:
+    destination: ~/.config/shells/nu/06-history
+    kind: file
+    source: home/username/.config/shells/nu/06-history
+  config-shells-nu-07-colours:
+    destination: ~/.config/shells/nu/07-colours
+    kind: file
+    source: home/username/.config/shells/nu/07-colours
+  config-shells-nu-08-translations:
+    destination: ~/.config/shells/nu/08-translations
+    kind: file
+    source: home/username/.config/shells/nu/08-translations
+  config-shells-pwsh-01-exports-ps1:
+    destination: ~/.config/shells/pwsh/01-exports.ps1
+    kind: file
+    source: home/username/.config/shells/pwsh/01-exports.ps1
+  config-shells-pwsh-02-functions-ps1:
+    destination: ~/.config/shells/pwsh/02-functions.ps1
+    kind: file
+    source: home/username/.config/shells/pwsh/02-functions.ps1
+  config-shells-pwsh-03-aliases-ps1:
+    destination: ~/.config/shells/pwsh/03-aliases.ps1
+    kind: file
+    source: home/username/.config/shells/pwsh/03-aliases.ps1
+  config-shells-pwsh-06-history-ps1:
+    destination: ~/.config/shells/pwsh/06-history.ps1
+    kind: file
+    source: home/username/.config/shells/pwsh/06-history.ps1
+  config-shells-pwsh-07-colours-ps1:
+    destination: ~/.config/shells/pwsh/07-colours.ps1
+    kind: file
+    source: home/username/.config/shells/pwsh/07-colours.ps1
+  config-shells-pwsh-08-translations-ps1:
+    destination: ~/.config/shells/pwsh/08-translations.ps1
+    kind: file
+    source: home/username/.config/shells/pwsh/08-translations.ps1
+  config-shells-zsh-01-exports:
+    destination: ~/.config/shells/zsh/01-exports
+    kind: file
+    source: home/username/.config/shells/zsh/01-exports
+  config-shells-zsh-02-functions:
+    destination: ~/.config/shells/zsh/02-functions
+    kind: file
+    source: home/username/.config/shells/zsh/02-functions
+  config-shells-zsh-03-aliases:
+    destination: ~/.config/shells/zsh/03-aliases
+    kind: file
+    source: home/username/.config/shells/zsh/03-aliases
+  config-shells-zsh-06-history:
+    destination: ~/.config/shells/zsh/06-history
+    kind: file
+    source: home/username/.config/shells/zsh/06-history
+  config-shells-zsh-07-colours:
+    destination: ~/.config/shells/zsh/07-colours
+    kind: file
+    source: home/username/.config/shells/zsh/07-colours
+  config-shells-zsh-08-translations:
+    destination: ~/.config/shells/zsh/08-translations
+    kind: file
+    source: home/username/.config/shells/zsh/08-translations
+  config-shells-zsh-alias:
+    destination: ~/.config/shells/zsh/alias
+    kind: dir
+    source: home/username/.config/shells/zsh/alias
+  config-shells-zsh-config-d-01-cores-zsh:
+    destination: ~/.config/shells/zsh/config.d/01-cores.zsh
+    kind: file
+    source: home/username/.config/shells/zsh/config.d/01-cores.zsh
+  config-shells-zsh-config-d-03-vari-veis-zsh:
+    destination: ~/.config/shells/zsh/config.d/03-variáveis.zsh
+    kind: file
+    source: home/username/.config/shells/zsh/config.d/03-variáveis.zsh
+  config-shells-zsh-config-d-04-ali-ses-zsh:
+    destination: ~/.config/shells/zsh/config.d/04-aliáses.zsh
+    kind: file
+    source: home/username/.config/shells/zsh/config.d/04-aliáses.zsh
+  config-shells-zsh-config-d-05-plugins-zsh:
+    destination: ~/.config/shells/zsh/config.d/05-plugins.zsh
+    kind: file
+    source: home/username/.config/shells/zsh/config.d/05-plugins.zsh
+  config-shells-zsh-config-d-06-fontes-zsh:
+    destination: ~/.config/shells/zsh/config.d/06-fontes.zsh
+    kind: file
+    source: home/username/.config/shells/zsh/config.d/06-fontes.zsh
+  config-shells-zsh-config-d-07-op-es-zsh:
+    destination: ~/.config/shells/zsh/config.d/07-opções.zsh
+    kind: file
+    source: home/username/.config/shells/zsh/config.d/07-opções.zsh
+  config-shells-zsh-config-d-08-teclas-de-atalho-zsh:
+    destination: ~/.config/shells/zsh/config.d/08-teclas-de-atalho.zsh
+    kind: file
+    source: home/username/.config/shells/zsh/config.d/08-teclas-de-atalho.zsh
+  config-shells-zsh-config-d-09-completa-es-zsh:
+    destination: ~/.config/shells/zsh/config.d/09-completações.zsh
+    kind: file
+    source: home/username/.config/shells/zsh/config.d/09-completações.zsh
+  config-shells-zsh-config-d-09-op-es-de-zytle-zsh:
+    destination: ~/.config/shells/zsh/config.d/09-opções-de-zytle.zsh
+    kind: file
+    source: home/username/.config/shells/zsh/config.d/09-opções-de-zytle.zsh
+  config-shells-zsh-config-d-10-prompt-zsh:
+    destination: ~/.config/shells/zsh/config.d/10-prompt.zsh
+    kind: file
+    source: home/username/.config/shells/zsh/config.d/10-prompt.zsh
+  config-shells-zsh-config-d-11-configura-es-de-git-zsh:
+    destination: ~/.config/shells/zsh/config.d/11-configurações-de-git.zsh
+    kind: file
+    source: home/username/.config/shells/zsh/config.d/11-configurações-de-git.zsh
+  config-shells-zsh-plugins:
+    destination: ~/.config/shells/zsh/plugins
+    kind: dir
+    source: home/username/.config/shells/zsh/plugins
+  config-shells-zsh-themes:
+    destination: ~/.config/shells/zsh/themes
+    kind: dir
+    source: home/username/.config/shells/zsh/themes
+  config-shells-zsh-zshrc:
+    destination: ~/.config/shells/zsh/.zshrc
+    kind: file
+    source: home/username/.config/shells/zsh/.zshrc
+  config-simple-scan:
+    destination: ~/.config/simple-scan
+    kind: dir
+    source: home/username/.config/simple-scan
+  config-simple-update-notifier:
+    destination: ~/.config/simple-update-notifier
+    kind: dir
+    source: home/username/.config/simple-update-notifier
+  config-solaar:
+    destination: ~/.config/solaar
+    kind: dir
+    source: home/username/.config/solaar
+  config-spectaclerc:
+    destination: ~/.config/spectaclerc
+    kind: file
+    source: home/username/.config/spectaclerc
+  config-sqlitebrowser:
+    destination: ~/.config/sqlitebrowser
+    kind: dir
+    source: home/username/.config/sqlitebrowser
+  config-sticky:
+    destination: ~/.config/sticky
+    kind: dir
+    source: home/username/.config/sticky
+  config-systemd:
+    destination: ~/.config/systemd
+    kind: dir
+    source: home/username/.config/systemd
+  config-systemsettingsrc:
+    destination: ~/.config/systemsettingsrc
+    kind: file
+    source: home/username/.config/systemsettingsrc
+  config-tilix:
+    destination: ~/.config/tilix
+    kind: dir
+    source: home/username/.config/tilix
+  config-tinifier-yml:
+    destination: ~/.config/tinifier.yml
+    kind: file
+    source: home/username/.config/tinifier.yml
+  config-torbrowser:
+    destination: ~/.config/torbrowser
+    kind: dir
+    source: home/username/.config/torbrowser
+  config-trashrc:
+    destination: ~/.config/trashrc
+    kind: file
+    source: home/username/.config/trashrc
+  config-trizen:
+    destination: ~/.config/trizen
+    kind: dir
+    source: home/username/.config/trizen
+  config-trolltech-conf:
+    destination: ~/.config/Trolltech.conf
+    kind: file
+    source: home/username/.config/Trolltech.conf
+  config-turborepo:
+    destination: ~/.config/turborepo
+    kind: dir
+    source: home/username/.config/turborepo
+  config-ulauncher:
+    destination: ~/.config/ulauncher
+    kind: dir
+    source: home/username/.config/ulauncher
+  config-unknown-organization:
+    destination: ~/.config/Unknown Organization
+    kind: dir
+    source: home/username/.config/Unknown Organization
+  config-user-dirs-dirs:
+    destination: ~/.config/user-dirs.dirs
+    kind: file
+    source: home/username/.config/user-dirs.dirs
+  config-user-dirs-locale:
+    destination: ~/.config/user-dirs.locale
+    kind: file
+    source: home/username/.config/user-dirs.locale
+  config-virtualboxvmrc:
+    destination: ~/.config/VirtualBoxVMrc
+    kind: file
+    source: home/username/.config/VirtualBoxVMrc
+  config-waybar:
+    destination: ~/.config/waybar
+    kind: dir
+    source: home/username/.config/waybar
+  config-weston-ini:
+    destination: ~/.config/weston.ini
+    kind: file
+    source: home/username/.config/weston.ini
+  config-wofi:
+    destination: ~/.config/wofi
+    kind: dir
+    source: home/username/.config/wofi
+  config-xdg-desktop-portal-kderc:
+    destination: ~/.config/xdg-desktop-portal-kderc
+    kind: file
+    source: home/username/.config/xdg-desktop-portal-kderc
+  config-xkb:
+    destination: ~/.config/xkb
+    kind: dir
+    source: home/username/.config/xkb
+  config-xsettingsd:
+    destination: ~/.config/xsettingsd
+    kind: dir
+    source: home/username/.config/xsettingsd
+  config-yay:
+    destination: ~/.config/yay
+    kind: dir
+    source: home/username/.config/yay
+  config-youtube-dl:
+    destination: ~/.config/youtube-dl
+    kind: dir
+    source: home/username/.config/youtube-dl
+  config-youtube-viewer:
+    destination: ~/.config/youtube-viewer
+    kind: dir
+    source: home/username/.config/youtube-viewer
+  config-zathura:
+    destination: ~/.config/zathura
+    kind: dir
+    source: home/username/.config/zathura
+  dmrc:
+    destination: ~/.dmrc
+    kind: file
+    source: home/username/.dmrc
+  docker:
+    destination: ~/.docker
+    kind: dir
+    source: home/username/.docker
+  dotnet:
+    destination: ~/.dotnet
+    kind: dir
+    source: home/username/.dotnet
+  fonts:
+    destination: ~/.fonts
+    kind: dir
+    source: home/username/.fonts
+  gitignore-global:
+    destination: ~/.gitignore-global
+    kind: file
+    source: home/username/.gitignore-global
+  gitkeep:
+    destination: ~/.gitkeep
+    kind: file
+    source: home/username/.gitkeep
+  gitmoji:
+    destination: ~/.gitmoji
+    kind: dir
+    source: home/username/.gitmoji
+  gtkrc-2-0:
+    destination: ~/.gtkrc-2.0
+    kind: file
+    source: home/username/.gtkrc-2.0
+  icons:
+    destination: ~/.icons
+    kind: dir
+    source: home/username/.icons
+  inputrc:
+    destination: ~/.inputrc
+    kind: file
+    source: home/username/.inputrc
+  jupyter:
+    destination: ~/.jupyter
+    kind: dir
+    source: home/username/.jupyter
+  kde:
+    destination: ~/.kde
+    kind: dir
+    source: home/username/.kde
+  kde4:
+    destination: ~/.kde4
+    kind: dir
+    source: home/username/.kde4
+  keyboard:
+    destination: ~/.keyboard
+    kind: file
+    source: home/username/.keyboard
+  local-bin-personal-executables-assets:
+    destination: ~/.local/bin/personal-executables/assets
+    kind: dir
+    source: home/username/.local/bin/personal-executables/assets
+  local-bin-personal-executables-block-the-unwanted-fonts:
+    destination: ~/.local/bin/personal-executables/block-the-unwanted-fonts
+    kind: file
+    source: home/username/.local/bin/personal-executables/block-the-unwanted-fonts
+  local-bin-personal-executables-clean-the-root-desktop-entries:
+    destination: ~/.local/bin/personal-executables/clean-the-root-desktop-entries
+    kind: file
+    source: home/username/.local/bin/personal-executables/clean-the-root-desktop-entries
+  local-bin-personal-executables-compose-the-editor-profile:
+    destination: ~/.local/bin/personal-executables/compose-the-editor-profile
+    kind: file
+    source: home/username/.local/bin/personal-executables/compose-the-editor-profile
+  local-bin-personal-executables-compress-and-flatten-the-pdfs:
+    destination: ~/.local/bin/personal-executables/compress-and-flatten-the-pdfs
+    kind: file
+    source: home/username/.local/bin/personal-executables/compress-and-flatten-the-pdfs
+  local-bin-personal-executables-convert-neofetch-to-fastfetch:
+    destination: ~/.local/bin/personal-executables/convert-neofetch-to-fastfetch
+    kind: file
+    source: home/username/.local/bin/personal-executables/convert-neofetch-to-fastfetch
+  local-bin-personal-executables-convert-the-chromium-search-engines:
+    destination: ~/.local/bin/personal-executables/convert-the-chromium-search-engines
+    kind: file
+    source: home/username/.local/bin/personal-executables/convert-the-chromium-search-engines
+  local-bin-personal-executables-convert-wikitext-to-md-and-html:
+    destination: ~/.local/bin/personal-executables/convert-wikitext-to-md-and-html
+    kind: file
+    source: home/username/.local/bin/personal-executables/convert-wikitext-to-md-and-html
+  local-bin-personal-executables-convert-yaml-to-hcl:
+    destination: ~/.local/bin/personal-executables/convert-yaml-to-hcl
+    kind: file
+    source: home/username/.local/bin/personal-executables/convert-yaml-to-hcl
+  local-bin-personal-executables-diagnose-and-fix-the-suspend-wake:
+    destination: ~/.local/bin/personal-executables/diagnose-and-fix-the-suspend-wake
+    kind: file
+    source: home/username/.local/bin/personal-executables/diagnose-and-fix-the-suspend-wake
+  local-bin-personal-executables-edit-with-micro-when-needed:
+    destination: ~/.local/bin/personal-executables/edit-with-micro-when-needed
+    kind: file
+    source: home/username/.local/bin/personal-executables/edit-with-micro-when-needed
+  local-bin-personal-executables-execute-glab-repo-create-automatically:
+    destination: ~/.local/bin/personal-executables/execute-glab-repo-create-automatically
+    kind: file
+    source: home/username/.local/bin/personal-executables/execute-glab-repo-create-automatically
+  local-bin-personal-executables-extract-colours-from-markdown-files:
+    destination: ~/.local/bin/personal-executables/extract-colours-from-markdown-files
+    kind: file
+    source: home/username/.local/bin/personal-executables/extract-colours-from-markdown-files
+  local-bin-personal-executables-extract-the-vscode-extensions-list:
+    destination: ~/.local/bin/personal-executables/extract-the-vscode-extensions-list
+    kind: file
+    source: home/username/.local/bin/personal-executables/extract-the-vscode-extensions-list
+  local-bin-personal-executables-find-closest-colour:
+    destination: ~/.local/bin/personal-executables/find-closest-colour
+    kind: file
+    source: home/username/.local/bin/personal-executables/find-closest-colour
+  local-bin-personal-executables-generate-the-fake-appearances:
+    destination: ~/.local/bin/personal-executables/generate-the-fake-appearances
+    kind: file
+    source: home/username/.local/bin/personal-executables/generate-the-fake-appearances
+  local-bin-personal-executables-install-and-update-homebrew:
+    destination: ~/.local/bin/personal-executables/install-and-update-homebrew
+    kind: file
+    source: home/username/.local/bin/personal-executables/install-and-update-homebrew
+  local-bin-personal-executables-install-and-update-miktex:
+    destination: ~/.local/bin/personal-executables/install-and-update-miktex
+    kind: file
+    source: home/username/.local/bin/personal-executables/install-and-update-miktex
+  local-bin-personal-executables-install-and-update-mise:
+    destination: ~/.local/bin/personal-executables/install-and-update-mise
+    kind: file
+    source: home/username/.local/bin/personal-executables/install-and-update-mise
+  local-bin-personal-executables-install-and-update-poetry:
+    destination: ~/.local/bin/personal-executables/install-and-update-poetry
+    kind: file
+    source: home/username/.local/bin/personal-executables/install-and-update-poetry
+  local-bin-personal-executables-install-jupyter-extensions:
+    destination: ~/.local/bin/personal-executables/install-jupyter-extensions
+    kind: file
+    source: home/username/.local/bin/personal-executables/install-jupyter-extensions
+  local-bin-personal-executables-merge-all-the-pdfs:
+    destination: ~/.local/bin/personal-executables/merge-all-the-pdfs
+    kind: file
+    source: home/username/.local/bin/personal-executables/merge-all-the-pdfs
+  local-bin-personal-executables-merge-the-chromium-preferences:
+    destination: ~/.local/bin/personal-executables/merge-the-chromium-preferences
+    kind: file
+    source: home/username/.local/bin/personal-executables/merge-the-chromium-preferences
+  local-bin-personal-executables-rename-the-editor-profile-folders:
+    destination: ~/.local/bin/personal-executables/rename-the-editor-profile-folders
+    kind: file
+    source: home/username/.local/bin/personal-executables/rename-the-editor-profile-folders
+  local-bin-personal-executables-scan-gitleaks:
+    destination: ~/.local/bin/personal-executables/scan-gitleaks
+    kind: file
+    source: home/username/.local/bin/personal-executables/scan-gitleaks
+  local-bin-personal-executables-scan-ripgrep:
+    destination: ~/.local/bin/personal-executables/scan-ripgrep
+    kind: file
+    source: home/username/.local/bin/personal-executables/scan-ripgrep
+  local-bin-personal-executables-sensible-terminal:
+    destination: ~/.local/bin/personal-executables/sensible-terminal
+    kind: file
+    source: home/username/.local/bin/personal-executables/sensible-terminal
+  local-bin-personal-executables-sensitive-scan:
+    destination: ~/.local/bin/personal-executables/sensitive-scan
+    kind: dir
+    source: home/username/.local/bin/personal-executables/sensitive-scan
+  local-bin-personal-executables-setup-editor-profiles-and-extensions:
+    destination: ~/.local/bin/personal-executables/setup-editor-profiles-and-extensions
+    kind: file
+    source: home/username/.local/bin/personal-executables/setup-editor-profiles-and-extensions
+  local-bin-personal-executables-split-the-compressed-file-in-volumes-in-7z:
+    destination: ~/.local/bin/personal-executables/split-the-compressed-file-in-volumes-in-7z
+    kind: file
+    source: home/username/.local/bin/personal-executables/split-the-compressed-file-in-volumes-in-7z
+  local-bin-personal-executables-synchronise-the-dictionaries:
+    destination: ~/.local/bin/personal-executables/synchronise-the-dictionaries
+    kind: file
+    source: home/username/.local/bin/personal-executables/synchronise-the-dictionaries
+  local-bin-personal-executables-test-the-fontconfig:
+    destination: ~/.local/bin/personal-executables/test-the-fontconfig
+    kind: file
+    source: home/username/.local/bin/personal-executables/test-the-fontconfig
+  local-bin-personal-executables-transcribe-audio-groq:
+    destination: ~/.local/bin/personal-executables/transcribe_audio_groq
+    kind: file
+    source: home/username/.local/bin/personal-executables/transcribe_audio_groq
+  local-share-applications:
+    destination: ~/.local/share/applications
+    kind: dir
+    source: home/username/.local/share/applications
+  local-share-aurorae:
+    destination: ~/.local/share/aurorae
+    kind: dir
+    source: home/username/.local/share/aurorae
+  local-share-bash-completion:
+    destination: ~/.local/share/bash-completion
+    kind: dir
+    source: home/username/.local/share/bash-completion
+  local-share-citra-emu-cheats:
+    destination: ~/.local/share/citra-emu/cheats
+    kind: dir
+    source: home/username/.local/share/citra-emu/cheats
+  local-share-citra-emu-nand-data-00000000000000000000000000000000-extdata-00048000-f000000b-metadata:
+    destination: ~/.local/share/citra-emu/nand/data/00000000000000000000000000000000/extdata/00048000/F000000B/metadata
+    kind: file
+    source: home/username/.local/share/citra-emu/nand/data/00000000000000000000000000000000/extdata/00048000/F000000B/metadata
+  local-share-citra-emu-nand-data-00000000000000000000000000000000-sysdata:
+    destination: ~/.local/share/citra-emu/nand/data/00000000000000000000000000000000/sysdata
+    kind: dir
+    source: home/username/.local/share/citra-emu/nand/data/00000000000000000000000000000000/sysdata
+  local-share-citra-emu-sdmc-dcim:
+    destination: ~/.local/share/citra-emu/sdmc/DCIM
+    kind: dir
+    source: home/username/.local/share/citra-emu/sdmc/DCIM
+  local-share-citra-emu-sdmc-nintendo-3ds-00000000000000000000000000000000-00000000000000000000000000000000-extdata:
+    destination: ~/.local/share/citra-emu/sdmc/Nintendo 3DS/00000000000000000000000000000000/00000000000000000000000000000000/extdata
+    kind: dir
+    source: home/username/.local/share/citra-emu/sdmc/Nintendo 3DS/00000000000000000000000000000000/00000000000000000000000000000000/extdata
+  ? local-share-citra-emu-sdmc-nintendo-3ds-00000000000000000000000000000000-00000000000000000000000000000000-title-00040000-001b5100-data-00000001-main
+  : destination: ~/.local/share/citra-emu/sdmc/Nintendo 3DS/00000000000000000000000000000000/00000000000000000000000000000000/title/00040000/001b5100/data/00000001/main
+    kind: file
+    source: home/username/.local/share/citra-emu/sdmc/Nintendo 3DS/00000000000000000000000000000000/00000000000000000000000000000000/title/00040000/001b5100/data/00000001/main
+  ? local-share-citra-emu-sdmc-nintendo-3ds-00000000000000000000000000000000-00000000000000000000000000000000-title-00040000-001b5100-data-00000001-metadata
+  : destination: ~/.local/share/citra-emu/sdmc/Nintendo 3DS/00000000000000000000000000000000/00000000000000000000000000000000/title/00040000/001b5100/data/00000001.metadata
+    kind: file
+    source: home/username/.local/share/citra-emu/sdmc/Nintendo 3DS/00000000000000000000000000000000/00000000000000000000000000000000/title/00040000/001b5100/data/00000001.metadata
+  local-share-citra-emu-sdmc-nintendo-3ds-private:
+    destination: ~/.local/share/citra-emu/sdmc/Nintendo 3DS/Private
+    kind: dir
+    source: home/username/.local/share/citra-emu/sdmc/Nintendo 3DS/Private
+  local-share-color-schemes:
+    destination: ~/.local/share/color-schemes
+    kind: dir
+    source: home/username/.local/share/color-schemes
+  local-share-composer:
+    destination: ~/.local/share/composer
+    kind: dir
+    source: home/username/.local/share/composer
+  local-share-desktop-directories:
+    destination: ~/.local/share/desktop-directories
+    kind: dir
+    source: home/username/.local/share/desktop-directories
+  local-share-espanso-packages-all-emojis-readme-md:
+    destination: ~/.local/share/espanso/packages/all-emojis/README.md
+    kind: file
+    source: home/username/.local/share/espanso/packages/all-emojis/README.md
+  local-share-fake-appearances:
+    destination: ~/.local/share/fake-appearances
+    kind: dir
+    source: home/username/.local/share/fake-appearances
+  local-share-figma-agent:
+    destination: ~/.local/share/figma-agent
+    kind: dir
+    source: home/username/.local/share/figma-agent
+  local-share-flatpak:
+    destination: ~/.local/share/flatpak
+    kind: dir
+    source: home/username/.local/share/flatpak
+  local-share-fonts:
+    destination: ~/.local/share/fonts
+    kind: dir
+    source: home/username/.local/share/fonts
+  local-share-hunspell:
+    destination: ~/.local/share/hunspell
+    kind: dir
+    source: home/username/.local/share/hunspell
+  local-share-icons:
+    destination: ~/.local/share/icons
+    kind: dir
+    source: home/username/.local/share/icons
+  local-share-kded6:
+    destination: ~/.local/share/kded6
+    kind: dir
+    source: home/username/.local/share/kded6
+  local-share-kio:
+    destination: ~/.local/share/kio
+    kind: dir
+    source: home/username/.local/share/kio
+  local-share-knewstuff3:
+    destination: ~/.local/share/knewstuff3
+    kind: dir
+    source: home/username/.local/share/knewstuff3
+  local-share-konsole:
+    destination: ~/.local/share/konsole
+    kind: dir
+    source: home/username/.local/share/konsole
+  local-share-krunnerstaterc:
+    destination: ~/.local/share/krunnerstaterc
+    kind: file
+    source: home/username/.local/share/krunnerstaterc
+  local-share-kservices5:
+    destination: ~/.local/share/kservices5
+    kind: dir
+    source: home/username/.local/share/kservices5
+  local-share-kwalletd:
+    destination: ~/.local/share/kwalletd
+    kind: dir
+    source: home/username/.local/share/kwalletd
+  local-share-kwin:
+    destination: ~/.local/share/kwin
+    kind: dir
+    source: home/username/.local/share/kwin
+  local-share-kxmlgui5:
+    destination: ~/.local/share/kxmlgui5
+    kind: dir
+    source: home/username/.local/share/kxmlgui5
+  local-share-licenses:
+    destination: ~/.local/share/licenses
+    kind: dir
+    source: home/username/.local/share/licenses
+  local-share-metainfo:
+    destination: ~/.local/share/metainfo
+    kind: dir
+    source: home/username/.local/share/metainfo
+  local-share-mime:
+    destination: ~/.local/share/mime
+    kind: dir
+    source: home/username/.local/share/mime
+  local-share-mimeapps-list:
+    destination: ~/.local/share/mimeapps.list
+    kind: file
+    source: home/username/.local/share/mimeapps.list
+  local-share-mise:
+    destination: ~/.local/share/mise
+    kind: dir
+    source: home/username/.local/share/mise
+  local-share-mx-tweak-data:
+    destination: ~/.local/share/mx-tweak-data
+    kind: dir
+    source: home/username/.local/share/mx-tweak-data
+  local-share-networkmanagement:
+    destination: ~/.local/share/networkmanagement
+    kind: dir
+    source: home/username/.local/share/networkmanagement
+  local-share-nvim:
+    destination: ~/.local/share/nvim
+    kind: dir
+    source: home/username/.local/share/nvim
+  local-share-nwg-look:
+    destination: ~/.local/share/nwg-look
+    kind: dir
+    source: home/username/.local/share/nwg-look
+  local-share-org-gnome-texteditor:
+    destination: ~/.local/share/org.gnome.TextEditor
+    kind: dir
+    source: home/username/.local/share/org.gnome.TextEditor
+  local-share-pixmaps:
+    destination: ~/.local/share/pixmaps
+    kind: dir
+    source: home/username/.local/share/pixmaps
+  local-share-plasma:
+    destination: ~/.local/share/plasma
+    kind: dir
+    source: home/username/.local/share/plasma
+  local-share-pnpm:
+    destination: ~/.local/share/pnpm
+    kind: dir
+    source: home/username/.local/share/pnpm
+  local-share-powershell-gitkeep:
+    destination: ~/.local/share/powershell/.gitkeep
+    kind: file
+    source: home/username/.local/share/powershell/.gitkeep
+  local-share-powershell-modules:
+    destination: '~/.local/share/powershell/Modules:'
+    kind: dir
+    source: 'home/username/.local/share/powershell/Modules:'
+  local-share-ranger:
+    destination: ~/.local/share/ranger
+    kind: dir
+    source: home/username/.local/share/ranger
+  local-share-rofi:
+    destination: ~/.local/share/rofi
+    kind: dir
+    source: home/username/.local/share/rofi
+  local-share-systemd:
+    destination: ~/.local/share/systemd
+    kind: dir
+    source: home/username/.local/share/systemd
+  local-share-themes:
+    destination: ~/.local/share/themes
+    kind: dir
+    source: home/username/.local/share/themes
+  local-share-ulauncher:
+    destination: ~/.local/share/ulauncher
+    kind: dir
+    source: home/username/.local/share/ulauncher
+  local-share-wallpapers:
+    destination: ~/.local/share/wallpapers
+    kind: dir
+    source: home/username/.local/share/wallpapers
+  local-share-waydroid-helper:
+    destination: ~/.local/share/waydroid-helper
+    kind: dir
+    source: home/username/.local/share/waydroid-helper
+  local-share-zathura:
+    destination: ~/.local/share/zathura
+    kind: dir
+    source: home/username/.local/share/zathura
+  miktex-texmfs-config-fontconfig:
+    destination: ~/.miktex/texmfs/config/fontconfig
+    kind: dir
+    source: home/username/.miktex/texmfs/config/fontconfig
+  miktex-texmfs-config-miktex-config-console-ini:
+    destination: ~/.miktex/texmfs/config/miktex/config/console.ini
+    kind: file
+    source: home/username/.miktex/texmfs/config/miktex/config/console.ini
+  miktex-texmfs-config-miktex-config-issues-json:
+    destination: ~/.miktex/texmfs/config/miktex/config/issues.json
+    kind: file
+    source: home/username/.miktex/texmfs/config/miktex/config/issues.json
+  miktex-texmfs-config-miktex-config-miktexstartup-ini:
+    destination: ~/.miktex/texmfs/config/miktex/config/miktexstartup.ini
+    kind: file
+    source: home/username/.miktex/texmfs/config/miktex/config/miktexstartup.ini
+  miktex-texmfs-config-tex:
+    destination: ~/.miktex/texmfs/config/tex
+    kind: dir
+    source: home/username/.miktex/texmfs/config/tex
+  mime-types:
+    destination: ~/.mime.types
+    kind: file
+    source: home/username/.mime.types
+  oh-my-bash:
+    destination: ~/.oh-my-bash
+    kind: dir
+    source: home/username/.oh-my-bash
+  p10k:
+    destination: ~/.p10k
+    kind: dir
+    source: home/username/.p10k
+  pam-environment:
+    destination: ~/.pam_environment
+    kind: file
+    source: home/username/.pam_environment
+  phpenv:
+    destination: ~/.phpenv
+    kind: dir
+    source: home/username/.phpenv
+  pnpm:
+    destination: ~/.pnpm
+    kind: dir
+    source: home/username/.pnpm
+  poshthemes:
+    destination: ~/.poshthemes
+    kind: dir
+    source: home/username/.poshthemes
+  profile:
+    destination: ~/.profile
+    kind: file
+    source: home/username/.profile
+  pydistutils-cfg:
+    destination: ~/.pydistutils.cfg
+    kind: file
+    source: home/username/.pydistutils.cfg
+  renviron:
+    destination: ~/.Renviron
+    kind: file
+    source: home/username/.Renviron
+  rhistory:
+    destination: ~/.Rhistory
+    kind: file
+    source: home/username/.Rhistory
+  root-etc-apt:
+    destination: /etc/apt
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/apt
+  root-etc-block-the-unwanted-fonts-list:
+    destination: /etc/block-the-unwanted-fonts.list
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/block-the-unwanted-fonts.list
+  root-etc-bluetooth:
+    destination: /etc/bluetooth
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/bluetooth
+  root-etc-clean-the-root-desktop-entries-list:
+    destination: /etc/clean-the-root-desktop-entries.list
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/clean-the-root-desktop-entries.list
+  root-etc-conf-d:
+    destination: /etc/conf.d
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/conf.d
+  root-etc-cryptissue:
+    destination: /etc/cryptissue
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/cryptissue
+  root-etc-default:
+    destination: /etc/default
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/default
+  root-etc-dnf:
+    destination: /etc/dnf
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/dnf
+  root-etc-dracut-conf-d:
+    destination: /etc/dracut.conf.d
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/dracut.conf.d
+  root-etc-environment:
+    destination: /etc/environment
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/environment
+  root-etc-figma-linux:
+    destination: /etc/figma-linux
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/figma-linux
+  root-etc-firewalld:
+    destination: /etc/firewalld
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/firewalld
+  root-etc-fonts:
+    destination: /etc/fonts
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/fonts
+  root-etc-fstab:
+    destination: /etc/fstab
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/fstab
+  root-etc-httpd-conf-extra-httpd-autoindex-conf:
+    destination: /etc/httpd/conf/extra/httpd-autoindex.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/extra/httpd-autoindex.conf
+  root-etc-httpd-conf-extra-httpd-dav-conf:
+    destination: /etc/httpd/conf/extra/httpd-dav.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/extra/httpd-dav.conf
+  root-etc-httpd-conf-extra-httpd-default-conf:
+    destination: /etc/httpd/conf/extra/httpd-default.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/extra/httpd-default.conf
+  root-etc-httpd-conf-extra-httpd-info-conf:
+    destination: /etc/httpd/conf/extra/httpd-info.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/extra/httpd-info.conf
+  root-etc-httpd-conf-extra-httpd-languages-conf:
+    destination: /etc/httpd/conf/extra/httpd-languages.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/extra/httpd-languages.conf
+  root-etc-httpd-conf-extra-httpd-manual-conf:
+    destination: /etc/httpd/conf/extra/httpd-manual.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/extra/httpd-manual.conf
+  root-etc-httpd-conf-extra-httpd-mpm-conf:
+    destination: /etc/httpd/conf/extra/httpd-mpm.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/extra/httpd-mpm.conf
+  root-etc-httpd-conf-extra-httpd-multilang-errordoc-conf:
+    destination: /etc/httpd/conf/extra/httpd-multilang-errordoc.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/extra/httpd-multilang-errordoc.conf
+  root-etc-httpd-conf-extra-httpd-userdir-conf:
+    destination: /etc/httpd/conf/extra/httpd-userdir.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/extra/httpd-userdir.conf
+  root-etc-httpd-conf-extra-httpd-vhosts-conf:
+    destination: /etc/httpd/conf/extra/httpd-vhosts.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/extra/httpd-vhosts.conf
+  root-etc-httpd-conf-extra-proxy-html-conf:
+    destination: /etc/httpd/conf/extra/proxy-html.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/extra/proxy-html.conf
+  root-etc-httpd-conf-httpd-conf:
+    destination: /etc/httpd/conf/httpd.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/httpd.conf
+  root-etc-httpd-conf-magic:
+    destination: /etc/httpd/conf/magic
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/magic
+  root-etc-httpd-conf-mime-types:
+    destination: /etc/httpd/conf/mime.types
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/httpd/conf/mime.types
+  root-etc-inputrc:
+    destination: /etc/inputrc
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/inputrc
+  root-etc-locale-conf:
+    destination: /etc/locale.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/locale.conf
+  root-etc-locale-gen:
+    destination: /etc/locale.gen
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/locale.gen
+  root-etc-makepkg-conf:
+    destination: /etc/makepkg.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/makepkg.conf
+  root-etc-mime-types:
+    destination: /etc/mime.types
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/mime.types
+  root-etc-modprobe-d:
+    destination: /etc/modprobe.d
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/modprobe.d
+  root-etc-modules-load-d:
+    destination: /etc/modules-load.d
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/modules-load.d
+  root-etc-nanorc:
+    destination: /etc/nanorc
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/nanorc
+  root-etc-network:
+    destination: /etc/network
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/network
+  root-etc-pacman-conf:
+    destination: /etc/pacman.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/pacman.conf
+  root-etc-pacman-d:
+    destination: /etc/pacman.d
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/pacman.d
+  root-etc-php:
+    destination: /etc/php
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/php
+  root-etc-profile-d:
+    destination: /etc/profile.d
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/profile.d
+  root-etc-qemu:
+    destination: /etc/qemu
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/qemu
+  root-etc-resolv-conf:
+    destination: /etc/resolv.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/resolv.conf
+  root-etc-sddm-conf:
+    destination: /etc/sddm.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/sddm.conf
+  root-etc-sddm-conf-d:
+    destination: /etc/sddm.conf.d
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/sddm.conf.d
+  root-etc-shells:
+    destination: /etc/shells
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/shells
+  root-etc-ssh:
+    destination: /etc/ssh
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/ssh
+  root-etc-sudo-conf:
+    destination: /etc/sudo.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/sudo.conf
+  root-etc-systemd:
+    destination: /etc/systemd
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/systemd
+  root-etc-timezone:
+    destination: /etc/timezone
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/timezone
+  root-etc-udev:
+    destination: /etc/udev
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/udev
+  root-etc-ufw:
+    destination: /etc/ufw
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/ufw
+  root-etc-vconsole-conf:
+    destination: /etc/vconsole.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/vconsole.conf
+  root-etc-welcome-installer-conf:
+    destination: /etc/welcome-installer.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/welcome-installer.conf
+  root-etc-welcomemessage-conf:
+    destination: /etc/welcomemessage.conf
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/etc/welcomemessage.conf
+  root-usr-local-bin:
+    destination: /usr/local/bin
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/usr/local/bin
+  root-usr-local-etc-gitkeep:
+    destination: /usr/local/etc/.gitkeep
+    kind: file
+    only:
+      os:
+      - linux
+    source: root/usr/local/etc/.gitkeep
+  root-usr-local-share-fonts:
+    destination: /usr/local/share/fonts
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/usr/local/share/fonts
+  root-usr-local-share-icons:
+    destination: /usr/local/share/icons
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/usr/local/share/icons
+  root-usr-local-share-locale:
+    destination: /usr/local/share/locale
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/usr/local/share/locale
+  root-usr-local-share-themes:
+    destination: /usr/local/share/themes
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/usr/local/share/themes
+  root-usr-local-share-zsh:
+    destination: /usr/local/share/zsh
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/usr/local/share/zsh
+  root-usr-share-fonts:
+    destination: /usr/share/fonts
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/usr/share/fonts
+  root-usr-share-qt5ct:
+    destination: /usr/share/qt5ct
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/usr/share/qt5ct
+  rprofile:
+    destination: ~/.Rprofile
+    kind: file
+    source: home/username/.Rprofile
+  screenlayout:
+    destination: ~/.screenlayout
+    kind: dir
+    source: home/username/.screenlayout
+  sdirs:
+    destination: ~/.sdirs
+    kind: file
+    source: home/username/.sdirs
+  selected-editor:
+    destination: ~/.selected_editor
+    kind: file
+    source: home/username/.selected_editor
+  taskbook-json:
+    destination: ~/.taskbook.json
+    kind: file
+    source: home/username/.taskbook.json
+  taskrc:
+    destination: ~/.taskrc
+    kind: file
+    source: home/username/.taskrc
+  texlive:
+    destination: ~/.texlive
+    kind: dir
+    source: home/username/.texlive
+  themes:
+    destination: ~/.themes
+    kind: dir
+    source: home/username/.themes
+  tmux:
+    destination: ~/.tmux
+    kind: dir
+    source: home/username/.tmux
+  tmux-conf:
+    destination: ~/.tmux.conf
+    kind: file
+    source: home/username/.tmux.conf
+  vim:
+    destination: ~/.vim
+    kind: dir
+    source: home/username/.vim
+  viminfo:
+    destination: ~/.viminfo
+    kind: file
+    source: home/username/.viminfo
+  vscode-profiles:
+    destination: ~/.vscode/profiles
+    kind: dir
+    source: home/username/.vscode/profiles
+  vscode-settings-csscomb-json:
+    destination: ~/.vscode/settings/csscomb.json
+    kind: file
+    source: home/username/.vscode/settings/csscomb.json
+  vscode-settings-extensions-c-jsonc:
+    destination: ~/.vscode/settings/extensions/c++.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/c++.jsonc
+  vscode-settings-extensions-color-highlight-jsonc:
+    destination: ~/.vscode/settings/extensions/color-highlight.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/color-highlight.jsonc
+  vscode-settings-extensions-colorize-jsonc:
+    destination: ~/.vscode/settings/extensions/colorize.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/colorize.jsonc
+  vscode-settings-extensions-css-jsonc:
+    destination: ~/.vscode/settings/extensions/css.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/css.jsonc
+  vscode-settings-extensions-csv-jsonc:
+    destination: ~/.vscode/settings/extensions/csv.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/csv.jsonc
+  vscode-settings-extensions-customizeui-jsonc:
+    destination: ~/.vscode/settings/extensions/customizeUI.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/customizeUI.jsonc
+  vscode-settings-extensions-dart-jsonc:
+    destination: ~/.vscode/settings/extensions/dart.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/dart.jsonc
+  vscode-settings-extensions-html-jsonc:
+    destination: ~/.vscode/settings/extensions/html.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/html.jsonc
+  vscode-settings-extensions-javascript-jsonc:
+    destination: ~/.vscode/settings/extensions/javascript.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/javascript.jsonc
+  vscode-settings-extensions-jekyll-jsonc:
+    destination: ~/.vscode/settings/extensions/jekyll.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/jekyll.jsonc
+  vscode-settings-extensions-julia-jsonc:
+    destination: ~/.vscode/settings/extensions/julia.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/julia.jsonc
+  vscode-settings-extensions-jupyter-jsonc:
+    destination: ~/.vscode/settings/extensions/jupyter.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/jupyter.jsonc
+  vscode-settings-extensions-latex-jsonc:
+    destination: ~/.vscode/settings/extensions/latex.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/latex.jsonc
+  vscode-settings-extensions-liquid-jsonc:
+    destination: ~/.vscode/settings/extensions/liquid.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/liquid.jsonc
+  vscode-settings-extensions-live-server-jsonc:
+    destination: ~/.vscode/settings/extensions/live-server.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/live-server.jsonc
+  vscode-settings-extensions-markdown-jsonc:
+    destination: ~/.vscode/settings/extensions/markdown.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/markdown.jsonc
+  vscode-settings-extensions-minify-jsonc:
+    destination: ~/.vscode/settings/extensions/minify.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/minify.jsonc
+  vscode-settings-extensions-php-jsonc:
+    destination: ~/.vscode/settings/extensions/php.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/php.jsonc
+  vscode-settings-extensions-python-jsonc:
+    destination: ~/.vscode/settings/extensions/python.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/python.jsonc
+  vscode-settings-extensions-r-jsonc:
+    destination: ~/.vscode/settings/extensions/r.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/r.jsonc
+  vscode-settings-extensions-scss-jsonc:
+    destination: ~/.vscode/settings/extensions/scss.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/scss.jsonc
+  vscode-settings-extensions-spellright-jsonc:
+    destination: ~/.vscode/settings/extensions/spellright.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/spellright.jsonc
+  vscode-settings-extensions-wikitex-jsonc:
+    destination: ~/.vscode/settings/extensions/wikitex.jsonc
+    kind: file
+    source: home/username/.vscode/settings/extensions/wikitex.jsonc
+  vscode-settings-formatters:
+    destination: ~/.vscode/settings/formatters
+    kind: dir
+    source: home/username/.vscode/settings/formatters
+  vscode-settings-global-code-snippets:
+    destination: ~/.vscode/settings/global.code-snippets
+    kind: file
+    source: home/username/.vscode/settings/global.code-snippets
+  vscode-settings-legacy:
+    destination: ~/.vscode/settings/legacy
+    kind: dir
+    source: home/username/.vscode/settings/legacy
+  vscode-settings-php-cs-php:
+    destination: ~/.vscode/settings/php_cs.php
+    kind: file
+    source: home/username/.vscode/settings/php_cs.php
+  vscode-settings-snippets-json:
+    destination: ~/.vscode/settings/snippets.json
+    kind: file
+    source: home/username/.vscode/settings/snippets.json
+  vscode-spellright-dict:
+    destination: ~/.vscode/spellright.dict
+    kind: file
+    source: home/username/.vscode/spellright.dict
+  vscode-themes:
+    destination: ~/.vscode/themes
+    kind: dir
+    source: home/username/.vscode/themes
+  vscode-workspaces-angular-code-workspace:
+    destination: ~/.vscode/workspaces/Angular.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/Angular.code-workspace
+  vscode-workspaces-bbcode-code-workspace:
+    destination: ~/.vscode/workspaces/BBCode.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/BBCode.code-workspace
+  vscode-workspaces-c-e-c-code-workspace:
+    destination: ~/.vscode/workspaces/C e C++.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/C e C++.code-workspace
+  vscode-workspaces-django-code-workspace:
+    destination: ~/.vscode/workspaces/Django.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/Django.code-workspace
+  vscode-workspaces-flutter-code-workspace:
+    destination: ~/.vscode/workspaces/Flutter.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/Flutter.code-workspace
+  vscode-workspaces-gatsby-code-workspace:
+    destination: ~/.vscode/workspaces/Gatsby.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/Gatsby.code-workspace
+  vscode-workspaces-gitkeep:
+    destination: ~/.vscode/workspaces/.gitkeep
+    kind: file
+    source: home/username/.vscode/workspaces/.gitkeep
+  vscode-workspaces-html-code-workspace:
+    destination: ~/.vscode/workspaces/HTML.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/HTML.code-workspace
+  vscode-workspaces-hugo-code-workspace:
+    destination: ~/.vscode/workspaces/Hugo.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/Hugo.code-workspace
+  vscode-workspaces-jekyll-b-sico-code-workspace:
+    destination: ~/.vscode/workspaces/Jekyll Básico.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/Jekyll Básico.code-workspace
+  vscode-workspaces-jupyter-code-workspace:
+    destination: ~/.vscode/workspaces/Jupyter.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/Jupyter.code-workspace
+  vscode-workspaces-latex-code-workspace:
+    destination: ~/.vscode/workspaces/LaTeX.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/LaTeX.code-workspace
+  vscode-workspaces-markdown-b-sico-code-workspace:
+    destination: ~/.vscode/workspaces/Markdown Básico.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/Markdown Básico.code-workspace
+  vscode-workspaces-php-avan-ado-code-workspace:
+    destination: ~/.vscode/workspaces/PHP Avançado.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/PHP Avançado.code-workspace
+  vscode-workspaces-php-b-sico-code-workspace:
+    destination: ~/.vscode/workspaces/PHP Básico.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/PHP Básico.code-workspace
+  vscode-workspaces-python-b-sico-code-workspace:
+    destination: ~/.vscode/workspaces/Python Básico.code-workspace
+    kind: file
+    source: home/username/.vscode/workspaces/Python Básico.code-workspace
+  xcompose:
+    destination: ~/.XCompose
+    kind: file
+    source: home/username/.XCompose
+  xdefaults:
+    destination: ~/.Xdefaults
+    kind: file
+    source: home/username/.Xdefaults
+  xinitrc:
+    destination: ~/.xinitrc
+    kind: file
+    source: home/username/.xinitrc
+  xkbmap:
+    destination: ~/.xkbmap
+    kind: file
+    source: home/username/.xkbmap
+  xmodmap:
+    destination: ~/.Xmodmap
+    kind: file
+    source: home/username/.Xmodmap
+  xresources:
+    destination: ~/.Xresources
+    kind: file
+    source: home/username/.Xresources
+  zprofile:
+    destination: ~/.zprofile
+    kind: file
+    source: home/username/.zprofile
+  zshenv:
+    destination: ~/.zshenv
+    kind: file
+    source: home/username/.zshenv
