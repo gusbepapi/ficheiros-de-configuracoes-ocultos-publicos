@@ -2249,3 +2249,23 @@ entries:
     destination: ~/.zshenv
     kind: file
     source: home/username/.zshenv
+
+# Symbolic links to folders that the system provides; an entry of kind `dir` would copy the folder, so `provision` creates the links
+install:
+  - name: vscode-insiders-dictionaries
+    command: sh
+    args:
+      - -c
+      - 'mkdir -p "$HOME/.config/Code - Insiders" && ln -sfn /usr/share/hunspell "$HOME/.config/Code - Insiders/Dictionaries"'
+    check:
+      command: sh
+      args: [-c, 'test -L "$HOME/.config/Code - Insiders/Dictionaries"']
+    only: {os: [linux]}
+  # Needs the rights of root and exists on Arch Linux only
+  - name: httpd-modules
+    command: ln
+    args: [-sfn, /usr/lib/httpd/modules, /etc/httpd/modules]
+    check:
+      command: test
+      args: [-L, /etc/httpd/modules]
+    only: {distro: [arch]}
