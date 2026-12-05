@@ -1551,6 +1551,8 @@ entries:
     destination: /etc/apt
     kind: dir
     only:
+      distro:
+      - debian
       os:
       - linux
     source: root/etc/apt
@@ -1579,6 +1581,8 @@ entries:
     destination: /etc/conf.d
     kind: dir
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/conf.d
@@ -1600,6 +1604,8 @@ entries:
     destination: /etc/dnf
     kind: dir
     only:
+      distro:
+      - fedora
       os:
       - linux
     source: root/etc/dnf
@@ -1607,6 +1613,8 @@ entries:
     destination: /etc/dracut.conf.d
     kind: dir
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/dracut.conf.d
@@ -1642,6 +1650,8 @@ entries:
     destination: /etc/fstab
     kind: file
     only:
+      hostname:
+      - aecesuperaluese
       os:
       - linux
     source: root/etc/fstab
@@ -1649,6 +1659,8 @@ entries:
     destination: /etc/httpd/conf/extra/httpd-autoindex.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/extra/httpd-autoindex.conf
@@ -1656,6 +1668,8 @@ entries:
     destination: /etc/httpd/conf/extra/httpd-dav.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/extra/httpd-dav.conf
@@ -1663,6 +1677,8 @@ entries:
     destination: /etc/httpd/conf/extra/httpd-default.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/extra/httpd-default.conf
@@ -1670,6 +1686,8 @@ entries:
     destination: /etc/httpd/conf/extra/httpd-info.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/extra/httpd-info.conf
@@ -1677,6 +1695,8 @@ entries:
     destination: /etc/httpd/conf/extra/httpd-languages.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/extra/httpd-languages.conf
@@ -1684,6 +1704,8 @@ entries:
     destination: /etc/httpd/conf/extra/httpd-manual.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/extra/httpd-manual.conf
@@ -1691,6 +1713,8 @@ entries:
     destination: /etc/httpd/conf/extra/httpd-mpm.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/extra/httpd-mpm.conf
@@ -1698,6 +1722,8 @@ entries:
     destination: /etc/httpd/conf/extra/httpd-multilang-errordoc.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/extra/httpd-multilang-errordoc.conf
@@ -1705,6 +1731,8 @@ entries:
     destination: /etc/httpd/conf/extra/httpd-userdir.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/extra/httpd-userdir.conf
@@ -1712,6 +1740,8 @@ entries:
     destination: /etc/httpd/conf/extra/httpd-vhosts.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/extra/httpd-vhosts.conf
@@ -1719,6 +1749,8 @@ entries:
     destination: /etc/httpd/conf/extra/proxy-html.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/extra/proxy-html.conf
@@ -1726,6 +1758,8 @@ entries:
     destination: /etc/httpd/conf/httpd.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/httpd.conf
@@ -1733,6 +1767,8 @@ entries:
     destination: /etc/httpd/conf/magic
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/magic
@@ -1740,6 +1776,8 @@ entries:
     destination: /etc/httpd/conf/mime.types
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/httpd/conf/mime.types
@@ -1768,6 +1806,8 @@ entries:
     destination: /etc/makepkg.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/makepkg.conf
@@ -1803,6 +1843,8 @@ entries:
     destination: /etc/network
     kind: dir
     only:
+      distro:
+      - debian
       os:
       - linux
     source: root/etc/network
@@ -1810,6 +1852,8 @@ entries:
     destination: /etc/pacman.conf
     kind: file
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/pacman.conf
@@ -1817,6 +1861,8 @@ entries:
     destination: /etc/pacman.d
     kind: dir
     only:
+      distro:
+      - arch
       os:
       - linux
     source: root/etc/pacman.d
@@ -1845,6 +1891,8 @@ entries:
     destination: /etc/resolv.conf
     kind: file
     only:
+      hostname:
+      - aecesuperaluese
       os:
       - linux
     source: root/etc/resolv.conf
@@ -1859,6 +1907,8 @@ entries:
     destination: /etc/sddm.conf.d
     kind: dir
     only:
+      distro:
+      - endeavouros
       os:
       - linux
     source: root/etc/sddm.conf.d
@@ -1922,6 +1972,8 @@ entries:
     destination: /etc/welcome-installer.conf
     kind: file
     only:
+      distro:
+      - endeavouros
       os:
       - linux
     source: root/etc/welcome-installer.conf
@@ -1929,6 +1981,8 @@ entries:
     destination: /etc/welcomemessage.conf
     kind: file
     only:
+      distro:
+      - endeavouros
       os:
       - linux
     source: root/etc/welcomemessage.conf
