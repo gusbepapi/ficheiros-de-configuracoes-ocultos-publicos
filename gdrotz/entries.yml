@@ -27,6 +27,10 @@ entries:
     destination: ~/.bashrc_debian
     kind: file
     source: home/username/.bashrc_debian
+  bladeformatterrc:
+    destination: ~/.bladeformatterrc
+    kind: file
+    source: home/username/.bladeformatterrc
   bundle:
     destination: ~/.bundle
     kind: dir
