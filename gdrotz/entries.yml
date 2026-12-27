@@ -983,6 +983,10 @@ entries:
     destination: ~/.config/sticky
     kind: dir
     source: home/username/.config/sticky
+  config-stylua:
+    destination: ~/.config/stylua
+    kind: dir
+    source: home/username/.config/stylua
   config-systemd:
     destination: ~/.config/systemd
     kind: dir
