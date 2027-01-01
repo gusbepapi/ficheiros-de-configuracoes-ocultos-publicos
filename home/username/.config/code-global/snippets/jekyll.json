@@ -1,0 +1,11 @@
+{
+	"Inserir a classe com t ": 
+	{
+		"prefix": "jkt",
+		"body": 
+		[
+			"{% t $1 %}"
+		],
+		"description": "Inserir uma classe de Jekyll com o plugin t"
+	}
+}

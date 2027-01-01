@@ -1,0 +1,31 @@
+{
+	"Inserir rapidamente sem echo": 
+	{
+		"prefix": "php",
+		"body": 
+		[
+			"<?php $1 ?>"
+		],
+		"description": "Inserir rapidamente sem echo"
+	},
+
+	"Inserir rapidamente com echo": 
+	{
+		"prefix": "php2",
+		"body": 
+		[
+			"<?php echo $1 ?>"
+		],
+		"description": "Inserir rapidamente com echo"
+	},
+
+	"Inserir a tradução com duplas aspas": 
+	{
+		"prefix": "def",
+		"body": 
+		[
+			"define(\"$1\", \"$2\");"
+		],
+		"description": "Inserir a tradução com duplas aspa"
+	}
+}

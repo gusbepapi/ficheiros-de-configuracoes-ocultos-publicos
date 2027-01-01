@@ -143,6 +143,10 @@ entries:
     destination: ~/.config/dialog
     kind: dir
     source: home/username/.config/dialog
+  code-global:
+    destination: ~/.config/code-global
+    kind: dir
+    source: home/username/.config/code-global
   config-dictionaries:
     destination: ~/.config/dictionaries
     kind: dir
@@ -2209,10 +2213,6 @@ entries:
     destination: ~/.vscode/settings/formatters
     kind: dir
     source: home/username/.vscode/settings/formatters
-  vscode-settings-global-code-snippets:
-    destination: ~/.vscode/settings/global.code-snippets
-    kind: file
-    source: home/username/.vscode/settings/global.code-snippets
   vscode-settings-legacy:
     destination: ~/.vscode/settings/legacy
     kind: dir
@@ -2225,10 +2225,6 @@ entries:
     destination: ~/.vscode/settings/snippets.json
     kind: file
     source: home/username/.vscode/settings/snippets.json
-  vscode-spellright-dict:
-    destination: ~/.vscode/spellright.dict
-    kind: file
-    source: home/username/.vscode/spellright.dict
   vscode-themes:
     destination: ~/.vscode/themes
     kind: dir
@@ -2332,14 +2328,15 @@ entries:
 
 # Symbolic links to folders that the system provides; an entry of kind `dir` would copy the folder, so `provision` creates the links
 install:
-  - name: vscode-insiders-dictionaries
+  # Each product reads the shared files of `~/.config/code-global`; a real `snippets` folder of a product must be moved away first
+  - name: code-global-links
     command: sh
     args:
       - -c
-      - 'mkdir -p "$HOME/.config/Code - Insiders" && ln -sfn /usr/share/hunspell "$HOME/.config/Code - Insiders/Dictionaries"'
+      - 'for product in "Code" "Code - Insiders" "VSCodium" "VSCodium - Insiders"; do mkdir -p "$HOME/.config/$product/User" && ln -sfn "$HOME/.config/code-global/snippets" "$HOME/.config/$product/User/snippets" && ln -sfn "$HOME/.config/code-global/settings.json" "$HOME/.config/$product/User/settings.json" && ln -sfn "$HOME/.config/code-global/keybindings.json" "$HOME/.config/$product/User/keybindings.json" && ln -sfn "$HOME/.config/code-global/dictionaries/hunspell" "$HOME/.config/$product/Dictionaries"; done'
     check:
       command: sh
-      args: [-c, 'test -L "$HOME/.config/Code - Insiders/Dictionaries"']
+      args: [-c, 'test -L "$HOME/.config/Code - Insiders/User/snippets" && test -L "$HOME/.config/VSCodium/Dictionaries"']
     only: {os: [linux]}
   # Needs the rights of root and exists on Arch Linux only
   - name: httpd-modules
@@ -2403,6 +2400,7 @@ profiles:
     - config-dconf
     - config-dharkael
     - config-dialog
+    - code-global
     - config-dictionaries
     - config-dolphinrc
     - config-dunst
@@ -2857,11 +2855,9 @@ profiles:
     - vscode-settings-extensions-spellright-jsonc
     - vscode-settings-extensions-wikitex-jsonc
     - vscode-settings-formatters
-    - vscode-settings-global-code-snippets
     - vscode-settings-legacy
     - vscode-settings-php-cs-php
     - vscode-settings-snippets-json
-    - vscode-spellright-dict
     - vscode-themes
     - vscode-workspaces-angular-code-workspace
     - vscode-workspaces-bbcode-code-workspace

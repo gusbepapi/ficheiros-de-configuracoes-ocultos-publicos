@@ -1,0 +1,61 @@
+{
+	"Tradução em Jekyll": 
+	{
+		"prefix": "jkt",
+		"body": 
+		[
+			"{% t $1 %}"
+		],
+		"description": "Inserir a tradução em Jekyll"
+	},
+
+	"Tradução duma aspa aberta «global.símbolo.aspaaberta»": 
+	{
+		"prefix": "jktaa",
+		"body": 
+		[
+			"{% t global.símbolo.aspaaberta %}"
+		],
+		"description": "Inserir a tradução-variável de uma aspa aberta «global.símbolo.aspaaberta» em Jekyll"
+	},
+
+	"Tradução duma aspa fechada «global.símbolo.aspafechada>> em Jekyll": 
+	{
+		"prefix": "jktaf",
+		"body": 
+		[
+			"{% t global.símbolo.aspafechada %}"
+		],
+		"description": "Inserir a tradução de uma variável de uma aspa fechada «global.símbolo.aspafechada>> em Jekyll"
+	},
+
+	"Uma tradução de um verbo «global.palavras.verbo.»": 
+	{
+		"prefix": "jktpv",
+		"body": 
+		[
+			"{% t global.palavras.verbo.$1 %}"
+		],
+		"description": "Inserir a tradução de uma variável de um verbo «global.palavras.verbo.» em Jekyll"
+	},
+
+	"Classe de capitalização com uma tradução": 
+	{
+		"prefix": "jkts",
+		"body": 
+		[
+			"<span class=\"capitalização\">{% t $1 %}</span>"
+		],
+		"description": "Inserir a classe de capitalização com tradução em Jekyll"
+	},
+	
+	"Classe de capitalização com uma tradução de um verbo «global.palavras.verbo.>> em Jekyll": 
+	{
+		"prefix": "jktspv",
+		"body": 
+		[
+			"<span class=\"capitalização\">{% t global.palavras.verbo.$1 %}</span>"
+		],
+		"description": "Inserir a classe de capitalização com a tradução de uma variável de um verbo «global.palavras.verbo.>> em Jekyll"
+	}
+}

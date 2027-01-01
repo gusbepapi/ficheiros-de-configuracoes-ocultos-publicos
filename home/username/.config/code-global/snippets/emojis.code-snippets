@@ -1,0 +1,191 @@
+{
+	"Argentina": 
+	{
+		"prefix": "~ar",
+		"body": 
+		[
+			"🇦🇷",
+		],
+		"description": "Insert Argentina flag emoji"
+	},
+	"Brazil": 
+	{
+		"prefix": "~br",
+		"body": 
+		[
+			"🇧🇷",
+		],
+		"description": "Insert Brazil flag emoji"
+	},
+	"Canada": 
+	{
+		"prefix": "~ca",
+		"body": 
+		[
+			"🇨🇦",
+		],
+		"description": "Insert Canada flag emoji"
+	},
+	"Chile": 
+	{
+		"prefix": "~cl",
+		"body": 
+		[
+			"🇨🇱",
+		],
+		"description": "Insert Chile flag emoji"
+	},
+	"France": 
+	{
+		"prefix": "~fr",
+		"body": 
+		[
+			"🇫🇷",
+		],
+		"description": "Insert France flag emoji"
+	},
+	"Georgia": 
+	{
+		"prefix": "~ka",
+		"body": 
+		[
+			"🇬🇪",
+		],
+		"description": "Insert Georgia flag emoji"
+	},
+	"Germany": 
+	{
+		"prefix": "~de",
+		"body": 
+		[
+			"🇩🇪",
+		],
+		"description": "Insert Germany flag emoji"
+	},
+	"Greece": 
+	{
+		"prefix": "~el",
+		"body": 
+		[
+			"🇬🇷",
+		],
+		"description": "Insert Greece flag emoji"
+	},
+	"Italy": 
+	{
+		"prefix": "~it",
+		"body": 
+		[
+			"🇮🇹",
+		],
+		"description": "Insert Italy flag emoji"
+	},
+	"Japan": 
+	{
+		"prefix": "~jp",
+		"body": 
+		[
+			"🇯🇵",
+		],
+		"description": "Insert Japan flag emoji"
+	},
+	"Mexico": 
+	{
+		"prefix": "~mx",
+		"body": 
+		[
+			"🇲🇽",
+		],
+		"description": "Insert Mexico flag emoji"
+	},
+	"Netherlands": 
+	{
+		"prefix": "~nl",
+		"body": 
+		[
+			"🇳🇱",
+		],
+		"description": "Insert the Netherlands flag emoji"
+	},
+	"Portugal": 
+	{
+		"prefix": "~pt",
+		"body": 
+		[
+			"🇵🇹",
+		],
+		"description": "Insert Portugal flag emoji"
+	},
+	"Romania": 
+	{
+		"prefix": "~ro",
+		"body": 
+		[
+			"🇷🇴",
+		],
+		"description": "Insert Romania flag emoji"
+	},
+	"Russia": 
+	{
+		"prefix": "~ro",
+		"body": 
+		[
+			"🇷🇺",
+		],
+		"description": "Insert Russia flag emoji"
+	},
+	"Spain": 
+	{
+		"prefix": "~es",
+		"body": 
+		[
+			"🇪🇸",
+		],
+		"description": "Insert Spain flag emoji"
+	},
+	"Tonga": 
+	{
+		"prefix": "~to",
+		"body": 
+		[
+			"🇹🇴",
+		],
+		"description": "Insert Tonga flag emoji"
+	},
+	"Ukraine": 
+	{
+		"prefix": "~ua",
+		"body": 
+		[
+			"🇺🇦",
+		],
+		"description": "Insert Ukraine flag emoji"
+	},
+	"United Kingdom": 
+	{
+		"prefix": "~uk",
+		"body": 
+		[
+			"🇬🇧",
+		],
+		"description": "Insert United Kingdom flag emoji"
+	},
+	"United States": 
+	{
+		"prefix": "~us",
+		"body": 
+		[
+			"🇺🇸",
+		],
+		"description": "Insert the United States flag emoji"
+	},
+	"Uruguay": 
+	{
+		"prefix": "~uy",
+		"body": 
+		[
+			"🇺🇾",
+		],
+		"description": "Insert Uruguay flag emoji"
+	}
+}

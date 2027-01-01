@@ -65,6 +65,7 @@ def targets(homes, projects):
       ('.config/*/User/spellright.dict', 'plain'),
       ('.config/*/User/globalStorage/valentjn.vscode-ltex/ltex.dictionary.*.txt', 'plain'),
       ('.vscode/spellright.dict', 'plain'),
+      ('.config/code-global/dictionaries/spellright.dict', 'plain'),
       ('.vscode/ltex.dictionary.*.txt', 'plain'),
       ('.vscode/ltex_dictionaries/*.txt', 'plain'),
       ('.aspell.*.pws', 'plain'),

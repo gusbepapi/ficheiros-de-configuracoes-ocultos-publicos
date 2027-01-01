@@ -1,0 +1,109 @@
+{
+	// CSS
+
+  "Inserir rapidamente @font-face": 
+	{
+		"prefix": "@font-face",
+		"body": 
+		[
+			"@font-face",
+			"{",
+				"\tfont-display: swap;",
+				"\tfont-family: \"$1\";",
+				"\tfont-style: $2;",
+				"\tfont-weight: $3;",
+				"\tsrc: url(\"$4\") format(\"$5\");",
+			"}"
+		],
+		"description": "Inserir rapidamente @font-face"
+	},
+
+	"Inserir rapidamente @media": 
+	{
+		"prefix": "media",
+		"body": 
+		[
+			"@media only screen and (max-width: $1)",
+			"{",
+				"\t$2",
+			"}"
+		],
+		"description": "Inserir rapidamente @media"
+	},
+
+	// HTML
+
+  "Imagem com classes em ordem alfabética": 
+	{
+		"prefix": "img",
+		"body": 
+		[
+			"<img alt=\"$3\" class=\"$1\" src=\"$2\">"
+		],
+		"description": "Inserir uma imagem com classes em ordem alfabética"
+	},
+
+	"Paleta de cor": 
+	{
+		"prefix": "spl1",
+		"body": 
+		[
+			"<span class=\"plano2\" style=\"background-color: $1\"></span>"
+		],
+		"description": "Inserir rapidamente a paleta e colocar a cor"
+	},
+
+	// Markdowm
+
+	"Corpo de código": 
+	{
+		"prefix": "precd",
+		"body": 
+		[
+			"```$1",
+			"$2",
+			"```"
+		],
+		"description": "Inserir rapidamente o corpo de código em Markdown"
+	},
+
+	// Teclas
+	// Keys
+
+	"Apple": 
+	{
+		"prefix": "maci",
+		"body": [""],
+		"description": "Inserir o símbolo do logotipo da Apple"
+	},
+
+	"Comando": 
+	{
+		"prefix": "cmd",
+		"body": ["⌘"],
+		"description": "Inserir o símbolo «comando» da Apple"
+	},
+
+	"Shift": 
+	{
+		"prefix": "shft",
+		"body": ["⇧"],
+		"description": "Inserir o símbolo de «shift»"
+	},
+	
+	"Opção": 
+	{
+		"prefix": "opt",
+		"body": ["⌥"],
+		"description": "Inserir o símbolo de «opção» da Apple"
+	},
+
+	// Characters
+	// Símbolos
+	"Símbolo de ESC": 
+	{
+		"prefix": "esc",
+		"body": [""],
+		"description": "Inserir o símbolo de ESC para o texto em ANSI"
+	}
+}
