@@ -83,6 +83,30 @@
           "SuggestURLTemplate": "https://es.wiktionary.org/w/api.php?action=opensearch&search={searchTerms}"
         },
         {
+          "Name": "Wiktionary (Dutch)",
+          "URLTemplate": "https://nl.wiktionary.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wknl",
+          "IconURL": "https://nl.wiktionary.org/static/favicon/piece.ico",
+          "SuggestURLTemplate": "https://nl.wiktionary.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
+          "Name": "Wiktionary (German)",
+          "URLTemplate": "https://de.wiktionary.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wkde",
+          "IconURL": "https://de.wiktionary.org/static/favicon/piece.ico",
+          "SuggestURLTemplate": "https://de.wiktionary.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
+          "Name": "Wiktionary (Romanian)",
+          "URLTemplate": "https://ro.wiktionary.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wkro",
+          "IconURL": "https://ro.wiktionary.org/static/favicon/piece.ico",
+          "SuggestURLTemplate": "https://ro.wiktionary.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
           "Name": "Google (British English)",
           "URLTemplate": "https://www.google.com/search?q={searchTerms}&hl=en-GB",
           "Method": "GET",
@@ -250,10 +274,31 @@
           "IconURL": "https://www.duden.de/favicon.ico"
         },
         {
+          "Name": "Interglot (English-Dutch)",
+          "URLTemplate": "https://www.interglot.com/dictionary/en/nl/search?q={searchTerms}&m=click",
+          "Method": "GET",
+          "Alias": "iglenl",
+          "IconURL": "https://www.interglot.com/favicon.ico"
+        },
+        {
+          "Name": "Interglot (Dutch-English)",
+          "URLTemplate": "https://www.interglot.com/dictionary/nl/en/translate/{searchTerms}?l=en%7Cnl",
+          "Method": "GET",
+          "Alias": "iglnle",
+          "IconURL": "https://www.interglot.com/favicon.ico"
+        },
+        {
+          "Name": "Garzanti Linguistica",
+          "URLTemplate": "https://www.garzantilinguistica.it/it/{searchTerms}/68914908d53226fa46084e98",
+          "Method": "GET",
+          "Alias": "grzn",
+          "IconURL": "https://www.garzantilinguistica.it/favicon.ico"
+        },
+        {
           "Name": "Langenscheidt (German-English)",
           "URLTemplate": "https://en.langenscheidt.com/german-english/{searchTerms}",
           "Method": "GET",
-          "Alias": "lang",
+          "Alias": "lgsch",
           "IconURL": "https://en.langenscheidt.com/favicon.ico"
         },
         {
@@ -281,7 +326,7 @@
           "Name": "Linguee (English-Portuguese)",
           "URLTemplate": "https://www.linguee.com/english-portuguese/search?source=auto&query={searchTerms}",
           "Method": "GET",
-          "Alias": "ling",
+          "Alias": "lgee",
           "IconURL": "https://www.linguee.com/favicon.ico"
         },
         {
@@ -316,21 +361,21 @@
           "Name": "Priberam",
           "URLTemplate": "https://dicionario.priberam.org/{searchTerms}",
           "Method": "GET",
-          "Alias": "pri",
+          "Alias": "prib",
           "IconURL": "https://dicionario.priberam.org/favicon.ico"
         },
         {
           "Name": "Reverso (English-Portuguese)",
           "URLTemplate": "https://dictionary.reverso.net/english-portuguese/{searchTerms}",
           "Method": "GET",
-          "Alias": "rev",
+          "Alias": "rvrs",
           "IconURL": "https://dictionary.reverso.net/favicon.ico"
         },
         {
           "Name": "SpanishDict",
           "URLTemplate": "https://www.spanishdict.com/translate/{searchTerms}",
           "Method": "GET",
-          "Alias": "sd",
+          "Alias": "spdic",
           "IconURL": "https://www.spanishdict.com/favicon.ico"
         },
         {
@@ -395,6 +440,55 @@
           "Method": "GET",
           "Alias": "wresen",
           "IconURL": "https://www.wordreference.com/favicon.ico"
+        },
+        {
+          "Name": "Woxikon (Portuguese-German)",
+          "URLTemplate": "https://dict.woxikon.pt/pt-de/{searchTerms}",
+          "Method": "GET",
+          "Alias": "wxptde",
+          "IconURL": "https://dict.woxikon.pt/favicon.ico"
+        },
+        {
+          "Name": "Woxikon (German-Portuguese)",
+          "URLTemplate": "https://dict.woxikon.pt/de-pt/{searchTerms}",
+          "Method": "GET",
+          "Alias": "wxdept",
+          "IconURL": "https://dict.woxikon.pt/favicon.ico"
+        },
+        {
+          "Name": "Woxikon (English-German)",
+          "URLTemplate": "https://dict.woxikon.pt/en-de/{searchTerms}",
+          "Method": "GET",
+          "Alias": "wxende",
+          "IconURL": "https://dict.woxikon.pt/favicon.ico"
+        },
+        {
+          "Name": "Woxikon (German-English)",
+          "URLTemplate": "https://dict.woxikon.pt/de-en/{searchTerms}",
+          "Method": "GET",
+          "Alias": "wxdeen",
+          "IconURL": "https://dict.woxikon.pt/favicon.ico"
+        },
+        {
+          "Name": "Vertalen (Dutch-Dutch)",
+          "URLTemplate": "https://www.vertalen.nu/vertaal?vertaal={searchTerms}&van=nl&naar=nl",
+          "Method": "GET",
+          "Alias": "vtlnlnl",
+          "IconURL": "https://www.vertalen.nu/favicon.ico"
+        },
+        {
+          "Name": "Vertalen (Dutch-English)",
+          "URLTemplate": "https://www.vertalen.nu/vertaal?vertaal={searchTerms}&van=nl&naar=en",
+          "Method": "GET",
+          "Alias": "vtlnlen",
+          "IconURL": "https://www.vertalen.nu/favicon.ico"
+        },
+        {
+          "Name": "Vertalen (English-Dutch)",
+          "URLTemplate": "https://www.vertalen.nu/vertaal?vertaal={searchTerms}&van=en&naar=nl",
+          "Method": "GET",
+          "Alias": "vtlennl",
+          "IconURL": "https://www.vertalen.nu/favicon.ico"
         }
       ]
     }

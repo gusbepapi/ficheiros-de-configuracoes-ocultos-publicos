@@ -2,7 +2,7 @@
 # Read by `build-the-firefox-search-policies`, which writes `/etc/firefox/policies/policies.json`
 # `<key>` in a name, an alias or an address is replaced by the value of `key` in each item of `items`
 # `confirmed: true` means that the address was checked against a page of the site or its documentation in January 2027;
-# the others come from memory and must be tried once after the installation
+# the others come from memory or from one example of the same pattern and must be tried once after the installation
 # The aliases are a proposal, because the original keywords are lost: type the alias and a space in the address bar
 version: 1
 engines:
@@ -32,6 +32,9 @@ engines:
       - { lang: it, label: Italian }
       - { lang: pt, label: Portuguese }
       - { lang: es, label: Spanish }
+      - { lang: nl, label: Dutch }
+      - { lang: de, label: German }
+      - { lang: ro, label: Romanian }
 
   # General search in several languages
   - name: "Google (<label>)"
@@ -73,18 +76,21 @@ engines:
   - { name: "dict.cc", alias: dcc, url: "https://www.dict.cc/?s={searchTerms}", icon: "https://www.dict.cc/favicon.ico", confirmed: true }
   - { name: "DLE (RAE)", alias: rae, url: "https://dle.rae.es/{searchTerms}", icon: "https://dle.rae.es/favicon.ico" }
   - { name: "Duden", alias: duden, url: "https://www.duden.de/suchen/dudenonline/{searchTerms}", icon: "https://www.duden.de/favicon.ico", confirmed: true }
-  - { name: "Langenscheidt (German-English)", alias: lang, url: "https://en.langenscheidt.com/german-english/{searchTerms}", icon: "https://en.langenscheidt.com/favicon.ico" }
+  - { name: "Interglot (English-Dutch)", alias: iglenl, url: "https://www.interglot.com/dictionary/en/nl/search?q={searchTerms}&m=click", icon: "https://www.interglot.com/favicon.ico", confirmed: true }
+  - { name: "Interglot (Dutch-English)", alias: iglnle, url: "https://www.interglot.com/dictionary/nl/en/translate/{searchTerms}?l=en%7Cnl", icon: "https://www.interglot.com/favicon.ico", confirmed: true }
+  - { name: "Garzanti Linguistica", alias: grzn, url: "https://www.garzantilinguistica.it/it/{searchTerms}/68914908d53226fa46084e98", icon: "https://www.garzantilinguistica.it/favicon.ico" }
+  - { name: "Langenscheidt (German-English)", alias: lgsch, url: "https://en.langenscheidt.com/german-english/{searchTerms}", icon: "https://en.langenscheidt.com/favicon.ico" }
   - { name: "Larousse (French)", alias: lar, url: "https://www.larousse.fr/dictionnaires/francais/{searchTerms}", icon: "https://www.larousse.fr/favicon.ico" }
   - { name: "Le Petit Robert", alias: rob, url: "https://petitrobert.lerobert.com/?forme={searchTerms}", icon: "https://petitrobert.lerobert.com/favicon.ico", confirmed: true }
   - { name: "LEO (English-German)", alias: leo, url: "https://dict.leo.org/englisch-deutsch/{searchTerms}", icon: "https://dict.leo.org/favicon.ico" }
-  - { name: "Linguee (English-Portuguese)", alias: ling, url: "https://www.linguee.com/english-portuguese/search?source=auto&query={searchTerms}", icon: "https://www.linguee.com/favicon.ico" }
+  - { name: "Linguee (English-Portuguese)", alias: lgee, url: "https://www.linguee.com/english-portuguese/search?source=auto&query={searchTerms}", icon: "https://www.linguee.com/favicon.ico" }
   - { name: "Merriam-Webster", alias: mw, url: "https://www.merriam-webster.com/dictionary/{searchTerms}", icon: "https://www.merriam-webster.com/favicon.ico" }
   - { name: "MijnWoordenboek (English-Dutch)", alias: mwb, url: "https://www.mijnwoordenboek.nl/vertaal/EN/NL/{searchTerms}", icon: "https://www.mijnwoordenboek.nl/favicon.ico", confirmed: true }
   - { name: "Oxford Learner's Dictionaries", alias: ox, url: "https://www.oxfordlearnersdictionaries.com/search/english/?q={searchTerms}", icon: "https://www.oxfordlearnersdictionaries.com/favicon.ico" }
   - { name: "PONS (English-Portuguese)", alias: pons, url: "https://en.pons.com/translate?q={searchTerms}&l=enpt&in=&lf=en", icon: "https://en.pons.com/favicon.ico" }
-  - { name: "Priberam", alias: pri, url: "https://dicionario.priberam.org/{searchTerms}", icon: "https://dicionario.priberam.org/favicon.ico" }
-  - { name: "Reverso (English-Portuguese)", alias: rev, url: "https://dictionary.reverso.net/english-portuguese/{searchTerms}", icon: "https://dictionary.reverso.net/favicon.ico" }
-  - { name: "SpanishDict", alias: sd, url: "https://www.spanishdict.com/translate/{searchTerms}", icon: "https://www.spanishdict.com/favicon.ico" }
+  - { name: "Priberam", alias: prib, url: "https://dicionario.priberam.org/{searchTerms}", icon: "https://dicionario.priberam.org/favicon.ico" }
+  - { name: "Reverso (English-Portuguese)", alias: rvrs, url: "https://dictionary.reverso.net/english-portuguese/{searchTerms}", icon: "https://dictionary.reverso.net/favicon.ico" }
+  - { name: "SpanishDict", alias: spdic, url: "https://www.spanishdict.com/translate/{searchTerms}", icon: "https://www.spanishdict.com/favicon.ico" }
   - { name: "Treccani (vocabolario)", alias: tre, url: "https://www.treccani.it/vocabolario/ricerca/{searchTerms}/", icon: "https://www.treccani.it/favicon.ico" }
 
   - name: "WordReference (<label>)"
@@ -102,10 +108,23 @@ engines:
       - { pair: enes, label: English-Spanish }
       - { pair: esen, label: Spanish-English }
 
-# Remembered, but the address could not be confirmed or recalled; add each one from the browser with a right click on its
-# search box and «Add a Keyword for this Search», or tell the address
-pending:
-  - Interglot
-  - Woxikon
-  - Garzanti Linguistica
-  - Vertalen
+  - name: "Woxikon (<label>)"
+    alias: "wx<code>"
+    url: "https://dict.woxikon.pt/<pair>/{searchTerms}"
+    icon: "https://dict.woxikon.pt/favicon.ico"
+    confirmed: true
+    items:
+      - { pair: pt-de, code: ptde, label: Portuguese-German }
+      - { pair: de-pt, code: dept, label: German-Portuguese }
+      - { pair: en-de, code: ende, label: English-German }
+      - { pair: de-en, code: deen, label: German-English }
+
+  - name: "Vertalen (<label>)"
+    alias: "vtl<code>"
+    url: "https://www.vertalen.nu/vertaal?vertaal={searchTerms}&van=<from>&naar=<to>"
+    icon: "https://www.vertalen.nu/favicon.ico"
+    confirmed: true
+    items:
+      - { from: nl, to: nl, code: nlnl, label: Dutch-Dutch }
+      - { from: nl, to: en, code: nlen, label: Dutch-English }
+      - { from: en, to: nl, code: ennl, label: English-Dutch }
