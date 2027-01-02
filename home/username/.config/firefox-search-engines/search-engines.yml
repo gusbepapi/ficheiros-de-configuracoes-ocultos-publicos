@@ -64,14 +64,14 @@ engines:
 
   # Software and maps
   - { name: "Arch Linux AUR", alias: aur, url: "https://aur.archlinux.org/packages?K={searchTerms}", icon: "https://aur.archlinux.org/static/images/favicon.ico" }
-  - { name: "Fedora Packages", alias: fed, url: "https://packages.fedoraproject.org/search?query={searchTerms}", icon: "https://packages.fedoraproject.org/favicon.ico" }
+  - { name: "Fedora Packages", alias: feddo, url: "https://packages.fedoraproject.org/search?query={searchTerms}", icon: "https://packages.fedoraproject.org/favicon.ico" }
   - { name: "GitLab", alias: gl, url: "https://gitlab.com/search?search={searchTerms}", icon: "https://gitlab.com/favicon.ico" }
   - { name: "Google Maps", alias: gm, url: "https://www.google.com/maps/search/{searchTerms}", icon: "https://www.google.com/images/branding/product/ico/maps15_bnuw3a_32dp.ico" }
-  - { name: "Void Linux Packages", alias: void, url: "https://voidlinux.org/packages/?arch=x86_64&q={searchTerms}", icon: "https://voidlinux.org/favicon.ico" }
+  - { name: "Void Linux Packages", alias: voidlx, url: "https://voidlinux.org/packages/?arch=x86_64&q={searchTerms}", icon: "https://voidlinux.org/favicon.ico" }
 
   # Dictionaries and translators
-  - { name: "Cambridge Dictionary", alias: cam, url: "https://dictionary.cambridge.org/search/english/direct/?q={searchTerms}", icon: "https://dictionary.cambridge.org/favicon.ico" }
-  - { name: "Collins Dictionary", alias: col, url: "https://www.collinsdictionary.com/search/?dictCode=english&q={searchTerms}", icon: "https://www.collinsdictionary.com/favicon.ico" }
+  - { name: "Cambridge Dictionary", alias: cambdg, url: "https://dictionary.cambridge.org/search/english/direct/?q={searchTerms}", icon: "https://dictionary.cambridge.org/favicon.ico" }
+  - { name: "Collins Dictionary", alias: collns, url: "https://www.collinsdictionary.com/search/?dictCode=english&q={searchTerms}", icon: "https://www.collinsdictionary.com/favicon.ico" }
   - { name: "Dicio", alias: dicio, url: "https://www.dicio.com.br/pesquisa.php?q={searchTerms}", icon: "https://www.dicio.com.br/favicon.ico" }
   - { name: "dict.cc", alias: dcc, url: "https://www.dict.cc/?s={searchTerms}", icon: "https://www.dict.cc/favicon.ico", confirmed: true }
   - { name: "DLE (RAE)", alias: rae, url: "https://dle.rae.es/{searchTerms}", icon: "https://dle.rae.es/favicon.ico" }
@@ -80,18 +80,18 @@ engines:
   - { name: "Interglot (Dutch-English)", alias: iglnle, url: "https://www.interglot.com/dictionary/nl/en/translate/{searchTerms}?l=en%7Cnl", icon: "https://www.interglot.com/favicon.ico", confirmed: true }
   - { name: "Garzanti Linguistica", alias: grzn, url: "https://www.garzantilinguistica.it/it/{searchTerms}/68914908d53226fa46084e98", icon: "https://www.garzantilinguistica.it/favicon.ico" }
   - { name: "Langenscheidt (German-English)", alias: lgsch, url: "https://en.langenscheidt.com/german-english/{searchTerms}", icon: "https://en.langenscheidt.com/favicon.ico" }
-  - { name: "Larousse (French)", alias: lar, url: "https://www.larousse.fr/dictionnaires/francais/{searchTerms}", icon: "https://www.larousse.fr/favicon.ico" }
-  - { name: "Le Petit Robert", alias: rob, url: "https://petitrobert.lerobert.com/?forme={searchTerms}", icon: "https://petitrobert.lerobert.com/favicon.ico", confirmed: true }
-  - { name: "LEO (English-German)", alias: leo, url: "https://dict.leo.org/englisch-deutsch/{searchTerms}", icon: "https://dict.leo.org/favicon.ico" }
+  - { name: "Larousse (French)", alias: lrsse, url: "https://www.larousse.fr/dictionnaires/francais/{searchTerms}", icon: "https://www.larousse.fr/favicon.ico" }
+  - { name: "Le Petit Robert", alias: leprob, url: "https://petitrobert.lerobert.com/?forme={searchTerms}", icon: "https://petitrobert.lerobert.com/favicon.ico", confirmed: true }
+  - { name: "LEO (English-German)", alias: leodict, url: "https://dict.leo.org/englisch-deutsch/{searchTerms}", icon: "https://dict.leo.org/favicon.ico" }
   - { name: "Linguee (English-Portuguese)", alias: lgee, url: "https://www.linguee.com/english-portuguese/search?source=auto&query={searchTerms}", icon: "https://www.linguee.com/favicon.ico" }
   - { name: "Merriam-Webster", alias: mw, url: "https://www.merriam-webster.com/dictionary/{searchTerms}", icon: "https://www.merriam-webster.com/favicon.ico" }
   - { name: "MijnWoordenboek (English-Dutch)", alias: mwb, url: "https://www.mijnwoordenboek.nl/vertaal/EN/NL/{searchTerms}", icon: "https://www.mijnwoordenboek.nl/favicon.ico", confirmed: true }
-  - { name: "Oxford Learner's Dictionaries", alias: ox, url: "https://www.oxfordlearnersdictionaries.com/search/english/?q={searchTerms}", icon: "https://www.oxfordlearnersdictionaries.com/favicon.ico" }
+  - { name: "Oxford Learner's Dictionaries", alias: oxf, url: "https://www.oxfordlearnersdictionaries.com/search/english/?q={searchTerms}", icon: "https://www.oxfordlearnersdictionaries.com/favicon.ico" }
   - { name: "PONS (English-Portuguese)", alias: pons, url: "https://en.pons.com/translate?q={searchTerms}&l=enpt&in=&lf=en", icon: "https://en.pons.com/favicon.ico" }
   - { name: "Priberam", alias: prib, url: "https://dicionario.priberam.org/{searchTerms}", icon: "https://dicionario.priberam.org/favicon.ico" }
   - { name: "Reverso (English-Portuguese)", alias: rvrs, url: "https://dictionary.reverso.net/english-portuguese/{searchTerms}", icon: "https://dictionary.reverso.net/favicon.ico" }
   - { name: "SpanishDict", alias: spdic, url: "https://www.spanishdict.com/translate/{searchTerms}", icon: "https://www.spanishdict.com/favicon.ico" }
-  - { name: "Treccani (vocabolario)", alias: tre, url: "https://www.treccani.it/vocabolario/ricerca/{searchTerms}/", icon: "https://www.treccani.it/favicon.ico" }
+  - { name: "Treccani (vocabolario)", alias: trecci, url: "https://www.treccani.it/vocabolario/ricerca/{searchTerms}/", icon: "https://www.treccani.it/favicon.ico" }
 
   - name: "WordReference (<label>)"
     alias: "wr<pair>"

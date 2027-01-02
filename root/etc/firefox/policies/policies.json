@@ -207,7 +207,7 @@
           "Name": "Fedora Packages",
           "URLTemplate": "https://packages.fedoraproject.org/search?query={searchTerms}",
           "Method": "GET",
-          "Alias": "fed",
+          "Alias": "feddo",
           "IconURL": "https://packages.fedoraproject.org/favicon.ico"
         },
         {
@@ -228,21 +228,21 @@
           "Name": "Void Linux Packages",
           "URLTemplate": "https://voidlinux.org/packages/?arch=x86_64&q={searchTerms}",
           "Method": "GET",
-          "Alias": "void",
+          "Alias": "voidlx",
           "IconURL": "https://voidlinux.org/favicon.ico"
         },
         {
           "Name": "Cambridge Dictionary",
           "URLTemplate": "https://dictionary.cambridge.org/search/english/direct/?q={searchTerms}",
           "Method": "GET",
-          "Alias": "cam",
+          "Alias": "cambdg",
           "IconURL": "https://dictionary.cambridge.org/favicon.ico"
         },
         {
           "Name": "Collins Dictionary",
           "URLTemplate": "https://www.collinsdictionary.com/search/?dictCode=english&q={searchTerms}",
           "Method": "GET",
-          "Alias": "col",
+          "Alias": "collns",
           "IconURL": "https://www.collinsdictionary.com/favicon.ico"
         },
         {
@@ -305,21 +305,21 @@
           "Name": "Larousse (French)",
           "URLTemplate": "https://www.larousse.fr/dictionnaires/francais/{searchTerms}",
           "Method": "GET",
-          "Alias": "lar",
+          "Alias": "lrsse",
           "IconURL": "https://www.larousse.fr/favicon.ico"
         },
         {
           "Name": "Le Petit Robert",
           "URLTemplate": "https://petitrobert.lerobert.com/?forme={searchTerms}",
           "Method": "GET",
-          "Alias": "rob",
+          "Alias": "leprob",
           "IconURL": "https://petitrobert.lerobert.com/favicon.ico"
         },
         {
           "Name": "LEO (English-German)",
           "URLTemplate": "https://dict.leo.org/englisch-deutsch/{searchTerms}",
           "Method": "GET",
-          "Alias": "leo",
+          "Alias": "leodict",
           "IconURL": "https://dict.leo.org/favicon.ico"
         },
         {
@@ -347,7 +347,7 @@
           "Name": "Oxford Learner's Dictionaries",
           "URLTemplate": "https://www.oxfordlearnersdictionaries.com/search/english/?q={searchTerms}",
           "Method": "GET",
-          "Alias": "ox",
+          "Alias": "oxf",
           "IconURL": "https://www.oxfordlearnersdictionaries.com/favicon.ico"
         },
         {
@@ -382,7 +382,7 @@
           "Name": "Treccani (vocabolario)",
           "URLTemplate": "https://www.treccani.it/vocabolario/ricerca/{searchTerms}/",
           "Method": "GET",
-          "Alias": "tre",
+          "Alias": "trecci",
           "IconURL": "https://www.treccani.it/favicon.ico"
         },
         {
