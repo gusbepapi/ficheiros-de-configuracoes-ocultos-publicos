@@ -2328,12 +2328,12 @@ entries:
 
 # Symbolic links to folders that the system provides; an entry of kind `dir` would copy the folder, so `provision` creates the links
 install:
-  # Each product reads the shared files of `~/.config/code-global`; a real `snippets` folder of a product must be moved away first
+  # Each product reads the shared files of `~/.config/code-global`; a real file or folder of a product is moved to the same name with `.before-code-global` first
   - name: code-global-links
     command: sh
     args:
       - -c
-      - 'for product in "Code" "Code - Insiders" "VSCodium" "VSCodium - Insiders"; do mkdir -p "$HOME/.config/$product/User" && ln -sfn "$HOME/.config/code-global/snippets" "$HOME/.config/$product/User/snippets" && ln -sfn "$HOME/.config/code-global/settings.json" "$HOME/.config/$product/User/settings.json" && ln -sfn "$HOME/.config/code-global/keybindings.json" "$HOME/.config/$product/User/keybindings.json" && ln -sfn "$HOME/.config/code-global/dictionaries/hunspell" "$HOME/.config/$product/Dictionaries"; done'
+      - 'for product in "Code" "Code - Insiders" "VSCodium" "VSCodium - Insiders"; do d="$HOME/.config/$product"; mkdir -p "$d/User"; for pair in "User/snippets:snippets" "User/settings.json:settings.json" "User/keybindings.json:keybindings.json" "Dictionaries:dictionaries/hunspell"; do t="$d/${pair%%:*}"; s="$HOME/.config/code-global/${pair#*:}"; if [ -e "$t" ] && [ ! -L "$t" ]; then [ ! -e "$t.before-code-global" ] || exit 1; mv "$t" "$t.before-code-global"; fi; ln -sfn "$s" "$t"; done; done'
     check:
       command: sh
       args: [-c, 'test -L "$HOME/.config/Code - Insiders/User/snippets" && test -L "$HOME/.config/VSCodium/Dictionaries"']
