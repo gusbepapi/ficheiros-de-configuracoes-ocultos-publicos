@@ -41,3 +41,21 @@ nodes:
       - { title: "Laptop 1440x837 (with browser)", width: 1440, height: 837, pixel-ratio: 2 }
       - { title: "Laptop 1440x900", width: 1440, height: 900, pixel-ratio: 2 }
       - { title: "Phone 375x559 (with browser)", width: 375, height: 559, pixel-ratio: 2, mobile: true }
+
+  # Keeping the order of the languages, which decides the language of the pages; none of these paths is tracked by a keyed hash
+  - path: [intl, accept_languages]
+    mode: replace
+    value: "en-GB,en-US,en,pt"
+
+  - path: [intl, selected_languages]
+    mode: replace
+    value: "en-GB,en-US,en,pt"
+
+  - path: [spellcheck, dictionaries]
+    mode: replace
+    value: ["en-GB"]
+
+  # Not offering to translate the languages that are read
+  - path: [translate_blocked_languages]
+    mode: replace
+    value: ["en", "pt"]
