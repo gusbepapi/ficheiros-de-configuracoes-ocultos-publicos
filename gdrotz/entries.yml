@@ -211,6 +211,10 @@ entries:
     destination: ~/.config/filetypesrc
     kind: file
     source: home/username/.config/filetypesrc
+  config-firefox-search-engines:
+    destination: ~/.config/firefox-search-engines
+    kind: dir
+    source: home/username/.config/firefox-search-engines
   config-fish:
     destination: ~/.config/fish
     kind: dir
@@ -1159,6 +1163,10 @@ entries:
     destination: ~/.local/bin/personal-executables/block-the-unwanted-fonts
     kind: file
     source: home/username/.local/bin/personal-executables/block-the-unwanted-fonts
+  local-bin-personal-executables-build-the-firefox-search-policies:
+    destination: ~/.local/bin/personal-executables/build-the-firefox-search-policies
+    kind: file
+    source: home/username/.local/bin/personal-executables/build-the-firefox-search-policies
   local-bin-personal-executables-clean-the-root-desktop-entries:
     destination: ~/.local/bin/personal-executables/clean-the-root-desktop-entries
     kind: file
@@ -1648,6 +1656,13 @@ entries:
       os:
       - linux
     source: root/etc/figma-linux
+  root-etc-firefox-policies:
+    destination: /etc/firefox/policies
+    kind: dir
+    only:
+      os:
+      - linux
+    source: root/etc/firefox/policies
   root-etc-firewalld:
     destination: /etc/firewalld
     kind: dir
@@ -2421,6 +2436,7 @@ profiles:
     - config-fcitx5
     - config-filelightrc
     - config-filetypesrc
+    - config-firefox-search-engines
     - config-fish
     - config-fisher
     - config-flags
@@ -2657,6 +2673,7 @@ profiles:
     - keyboard
     - local-bin-personal-executables-assets
     - local-bin-personal-executables-block-the-unwanted-fonts
+    - local-bin-personal-executables-build-the-firefox-search-policies
     - local-bin-personal-executables-clean-the-root-desktop-entries
     - local-bin-personal-executables-compose-the-editor-profile
     - local-bin-personal-executables-compress-and-flatten-the-pdfs
@@ -2769,6 +2786,7 @@ profiles:
     - root-etc-dracut-conf-d
     - root-etc-environment
     - root-etc-figma-linux
+    - root-etc-firefox-policies
     - root-etc-firewalld
     - root-etc-fonts
     - root-etc-fstab

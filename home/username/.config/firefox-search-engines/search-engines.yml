@@ -1,0 +1,111 @@
+# Custom search engines of Firefox, rebuilt from memory in January 2027 after the loss of the profile of 2010 to 2021
+# Read by `build-the-firefox-search-policies`, which writes `/etc/firefox/policies/policies.json`
+# `<key>` in a name, an alias or an address is replaced by the value of `key` in each item of `items`
+# `confirmed: true` means that the address was checked against a page of the site or its documentation in January 2027;
+# the others come from memory and must be tried once after the installation
+# The aliases are a proposal, because the original keywords are lost: type the alias and a space in the address bar
+version: 1
+engines:
+  # Encyclopaedias and wiktionaries
+  - name: "Wikipedia (<label>)"
+    alias: "w<lang>"
+    url: "https://<lang>.wikipedia.org/wiki/Special:Search?search={searchTerms}"
+    suggest: "https://<lang>.wikipedia.org/w/api.php?action=opensearch&search={searchTerms}"
+    icon: "https://<lang>.wikipedia.org/static/favicon/wikipedia.ico"
+    confirmed: true
+    items:
+      - { lang: en, label: English }
+      - { lang: fr, label: French }
+      - { lang: it, label: Italian }
+      - { lang: pt, label: Portuguese }
+      - { lang: es, label: Spanish }
+
+  - name: "Wiktionary (<label>)"
+    alias: "wk<lang>"
+    url: "https://<lang>.wiktionary.org/wiki/Special:Search?search={searchTerms}"
+    suggest: "https://<lang>.wiktionary.org/w/api.php?action=opensearch&search={searchTerms}"
+    icon: "https://<lang>.wiktionary.org/static/favicon/piece.ico"
+    confirmed: true
+    items:
+      - { lang: en, label: English }
+      - { lang: fr, label: French }
+      - { lang: it, label: Italian }
+      - { lang: pt, label: Portuguese }
+      - { lang: es, label: Spanish }
+
+  # General search in several languages
+  - name: "Google (<label>)"
+    alias: "g<code>"
+    url: "https://www.google.com/search?q={searchTerms}&hl=<hl>"
+    icon: "https://www.gstatic.com/images/branding/searchlogo/ico/favicon.ico"
+    items:
+      - { code: en, hl: en-GB, label: British English }
+      - { code: br, hl: pt-BR, label: Brazilian Portuguese }
+      - { code: pt, hl: pt-PT, label: European Portuguese }
+      - { code: fr, hl: fr, label: French }
+      - { code: it, hl: it, label: Italian }
+      - { code: es, hl: es, label: Spanish }
+
+  - name: "DuckDuckGo (<label>)"
+    alias: "d<code>"
+    url: "https://duckduckgo.com/?q={searchTerms}&kl=<kl>"
+    suggest: "https://duckduckgo.com/ac/?q={searchTerms}&type=list"
+    icon: "https://duckduckgo.com/favicon.ico"
+    items:
+      - { code: en, kl: uk-en, label: British English }
+      - { code: br, kl: br-pt, label: Brazilian Portuguese }
+      - { code: pt, kl: pt-pt, label: European Portuguese }
+      - { code: fr, kl: fr-fr, label: French }
+      - { code: it, kl: it-it, label: Italian }
+      - { code: es, kl: es-es, label: Spanish }
+
+  # Software and maps
+  - { name: "Arch Linux AUR", alias: aur, url: "https://aur.archlinux.org/packages?K={searchTerms}", icon: "https://aur.archlinux.org/static/images/favicon.ico" }
+  - { name: "Fedora Packages", alias: fed, url: "https://packages.fedoraproject.org/search?query={searchTerms}", icon: "https://packages.fedoraproject.org/favicon.ico" }
+  - { name: "GitLab", alias: gl, url: "https://gitlab.com/search?search={searchTerms}", icon: "https://gitlab.com/favicon.ico" }
+  - { name: "Google Maps", alias: gm, url: "https://www.google.com/maps/search/{searchTerms}", icon: "https://www.google.com/images/branding/product/ico/maps15_bnuw3a_32dp.ico" }
+  - { name: "Void Linux Packages", alias: void, url: "https://voidlinux.org/packages/?arch=x86_64&q={searchTerms}", icon: "https://voidlinux.org/favicon.ico" }
+
+  # Dictionaries and translators
+  - { name: "Cambridge Dictionary", alias: cam, url: "https://dictionary.cambridge.org/search/english/direct/?q={searchTerms}", icon: "https://dictionary.cambridge.org/favicon.ico" }
+  - { name: "Collins Dictionary", alias: col, url: "https://www.collinsdictionary.com/search/?dictCode=english&q={searchTerms}", icon: "https://www.collinsdictionary.com/favicon.ico" }
+  - { name: "Dicio", alias: dicio, url: "https://www.dicio.com.br/pesquisa.php?q={searchTerms}", icon: "https://www.dicio.com.br/favicon.ico" }
+  - { name: "dict.cc", alias: dcc, url: "https://www.dict.cc/?s={searchTerms}", icon: "https://www.dict.cc/favicon.ico", confirmed: true }
+  - { name: "DLE (RAE)", alias: rae, url: "https://dle.rae.es/{searchTerms}", icon: "https://dle.rae.es/favicon.ico" }
+  - { name: "Duden", alias: duden, url: "https://www.duden.de/suchen/dudenonline/{searchTerms}", icon: "https://www.duden.de/favicon.ico", confirmed: true }
+  - { name: "Langenscheidt (German-English)", alias: lang, url: "https://en.langenscheidt.com/german-english/{searchTerms}", icon: "https://en.langenscheidt.com/favicon.ico" }
+  - { name: "Larousse (French)", alias: lar, url: "https://www.larousse.fr/dictionnaires/francais/{searchTerms}", icon: "https://www.larousse.fr/favicon.ico" }
+  - { name: "Le Petit Robert", alias: rob, url: "https://petitrobert.lerobert.com/?forme={searchTerms}", icon: "https://petitrobert.lerobert.com/favicon.ico", confirmed: true }
+  - { name: "LEO (English-German)", alias: leo, url: "https://dict.leo.org/englisch-deutsch/{searchTerms}", icon: "https://dict.leo.org/favicon.ico" }
+  - { name: "Linguee (English-Portuguese)", alias: ling, url: "https://www.linguee.com/english-portuguese/search?source=auto&query={searchTerms}", icon: "https://www.linguee.com/favicon.ico" }
+  - { name: "Merriam-Webster", alias: mw, url: "https://www.merriam-webster.com/dictionary/{searchTerms}", icon: "https://www.merriam-webster.com/favicon.ico" }
+  - { name: "MijnWoordenboek (English-Dutch)", alias: mwb, url: "https://www.mijnwoordenboek.nl/vertaal/EN/NL/{searchTerms}", icon: "https://www.mijnwoordenboek.nl/favicon.ico", confirmed: true }
+  - { name: "Oxford Learner's Dictionaries", alias: ox, url: "https://www.oxfordlearnersdictionaries.com/search/english/?q={searchTerms}", icon: "https://www.oxfordlearnersdictionaries.com/favicon.ico" }
+  - { name: "PONS (English-Portuguese)", alias: pons, url: "https://en.pons.com/translate?q={searchTerms}&l=enpt&in=&lf=en", icon: "https://en.pons.com/favicon.ico" }
+  - { name: "Priberam", alias: pri, url: "https://dicionario.priberam.org/{searchTerms}", icon: "https://dicionario.priberam.org/favicon.ico" }
+  - { name: "Reverso (English-Portuguese)", alias: rev, url: "https://dictionary.reverso.net/english-portuguese/{searchTerms}", icon: "https://dictionary.reverso.net/favicon.ico" }
+  - { name: "SpanishDict", alias: sd, url: "https://www.spanishdict.com/translate/{searchTerms}", icon: "https://www.spanishdict.com/favicon.ico" }
+  - { name: "Treccani (vocabolario)", alias: tre, url: "https://www.treccani.it/vocabolario/ricerca/{searchTerms}/", icon: "https://www.treccani.it/favicon.ico" }
+
+  - name: "WordReference (<label>)"
+    alias: "wr<pair>"
+    url: "https://www.wordreference.com/<pair>/{searchTerms}"
+    icon: "https://www.wordreference.com/favicon.ico"
+    confirmed: true
+    items:
+      - { pair: enpt, label: English-Portuguese }
+      - { pair: pten, label: Portuguese-English }
+      - { pair: enfr, label: English-French }
+      - { pair: fren, label: French-English }
+      - { pair: enit, label: English-Italian }
+      - { pair: iten, label: Italian-English }
+      - { pair: enes, label: English-Spanish }
+      - { pair: esen, label: Spanish-English }
+
+# Remembered, but the address could not be confirmed or recalled; add each one from the browser with a right click on its
+# search box and «Add a Keyword for this Search», or tell the address
+pending:
+  - Interglot
+  - Woxikon
+  - Garzanti Linguistica
+  - Vertalen

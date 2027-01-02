@@ -1,0 +1,402 @@
+{
+  "policies": {
+    "SearchEngines": {
+      "Add": [
+        {
+          "Name": "Wikipedia (English)",
+          "URLTemplate": "https://en.wikipedia.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wen",
+          "IconURL": "https://en.wikipedia.org/static/favicon/wikipedia.ico",
+          "SuggestURLTemplate": "https://en.wikipedia.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
+          "Name": "Wikipedia (French)",
+          "URLTemplate": "https://fr.wikipedia.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wfr",
+          "IconURL": "https://fr.wikipedia.org/static/favicon/wikipedia.ico",
+          "SuggestURLTemplate": "https://fr.wikipedia.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
+          "Name": "Wikipedia (Italian)",
+          "URLTemplate": "https://it.wikipedia.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wit",
+          "IconURL": "https://it.wikipedia.org/static/favicon/wikipedia.ico",
+          "SuggestURLTemplate": "https://it.wikipedia.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
+          "Name": "Wikipedia (Portuguese)",
+          "URLTemplate": "https://pt.wikipedia.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wpt",
+          "IconURL": "https://pt.wikipedia.org/static/favicon/wikipedia.ico",
+          "SuggestURLTemplate": "https://pt.wikipedia.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
+          "Name": "Wikipedia (Spanish)",
+          "URLTemplate": "https://es.wikipedia.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wes",
+          "IconURL": "https://es.wikipedia.org/static/favicon/wikipedia.ico",
+          "SuggestURLTemplate": "https://es.wikipedia.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
+          "Name": "Wiktionary (English)",
+          "URLTemplate": "https://en.wiktionary.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wken",
+          "IconURL": "https://en.wiktionary.org/static/favicon/piece.ico",
+          "SuggestURLTemplate": "https://en.wiktionary.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
+          "Name": "Wiktionary (French)",
+          "URLTemplate": "https://fr.wiktionary.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wkfr",
+          "IconURL": "https://fr.wiktionary.org/static/favicon/piece.ico",
+          "SuggestURLTemplate": "https://fr.wiktionary.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
+          "Name": "Wiktionary (Italian)",
+          "URLTemplate": "https://it.wiktionary.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wkit",
+          "IconURL": "https://it.wiktionary.org/static/favicon/piece.ico",
+          "SuggestURLTemplate": "https://it.wiktionary.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
+          "Name": "Wiktionary (Portuguese)",
+          "URLTemplate": "https://pt.wiktionary.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wkpt",
+          "IconURL": "https://pt.wiktionary.org/static/favicon/piece.ico",
+          "SuggestURLTemplate": "https://pt.wiktionary.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
+          "Name": "Wiktionary (Spanish)",
+          "URLTemplate": "https://es.wiktionary.org/wiki/Special:Search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "wkes",
+          "IconURL": "https://es.wiktionary.org/static/favicon/piece.ico",
+          "SuggestURLTemplate": "https://es.wiktionary.org/w/api.php?action=opensearch&search={searchTerms}"
+        },
+        {
+          "Name": "Google (British English)",
+          "URLTemplate": "https://www.google.com/search?q={searchTerms}&hl=en-GB",
+          "Method": "GET",
+          "Alias": "gen",
+          "IconURL": "https://www.gstatic.com/images/branding/searchlogo/ico/favicon.ico"
+        },
+        {
+          "Name": "Google (Brazilian Portuguese)",
+          "URLTemplate": "https://www.google.com/search?q={searchTerms}&hl=pt-BR",
+          "Method": "GET",
+          "Alias": "gbr",
+          "IconURL": "https://www.gstatic.com/images/branding/searchlogo/ico/favicon.ico"
+        },
+        {
+          "Name": "Google (European Portuguese)",
+          "URLTemplate": "https://www.google.com/search?q={searchTerms}&hl=pt-PT",
+          "Method": "GET",
+          "Alias": "gpt",
+          "IconURL": "https://www.gstatic.com/images/branding/searchlogo/ico/favicon.ico"
+        },
+        {
+          "Name": "Google (French)",
+          "URLTemplate": "https://www.google.com/search?q={searchTerms}&hl=fr",
+          "Method": "GET",
+          "Alias": "gfr",
+          "IconURL": "https://www.gstatic.com/images/branding/searchlogo/ico/favicon.ico"
+        },
+        {
+          "Name": "Google (Italian)",
+          "URLTemplate": "https://www.google.com/search?q={searchTerms}&hl=it",
+          "Method": "GET",
+          "Alias": "git",
+          "IconURL": "https://www.gstatic.com/images/branding/searchlogo/ico/favicon.ico"
+        },
+        {
+          "Name": "Google (Spanish)",
+          "URLTemplate": "https://www.google.com/search?q={searchTerms}&hl=es",
+          "Method": "GET",
+          "Alias": "ges",
+          "IconURL": "https://www.gstatic.com/images/branding/searchlogo/ico/favicon.ico"
+        },
+        {
+          "Name": "DuckDuckGo (British English)",
+          "URLTemplate": "https://duckduckgo.com/?q={searchTerms}&kl=uk-en",
+          "Method": "GET",
+          "Alias": "den",
+          "IconURL": "https://duckduckgo.com/favicon.ico",
+          "SuggestURLTemplate": "https://duckduckgo.com/ac/?q={searchTerms}&type=list"
+        },
+        {
+          "Name": "DuckDuckGo (Brazilian Portuguese)",
+          "URLTemplate": "https://duckduckgo.com/?q={searchTerms}&kl=br-pt",
+          "Method": "GET",
+          "Alias": "dbr",
+          "IconURL": "https://duckduckgo.com/favicon.ico",
+          "SuggestURLTemplate": "https://duckduckgo.com/ac/?q={searchTerms}&type=list"
+        },
+        {
+          "Name": "DuckDuckGo (European Portuguese)",
+          "URLTemplate": "https://duckduckgo.com/?q={searchTerms}&kl=pt-pt",
+          "Method": "GET",
+          "Alias": "dpt",
+          "IconURL": "https://duckduckgo.com/favicon.ico",
+          "SuggestURLTemplate": "https://duckduckgo.com/ac/?q={searchTerms}&type=list"
+        },
+        {
+          "Name": "DuckDuckGo (French)",
+          "URLTemplate": "https://duckduckgo.com/?q={searchTerms}&kl=fr-fr",
+          "Method": "GET",
+          "Alias": "dfr",
+          "IconURL": "https://duckduckgo.com/favicon.ico",
+          "SuggestURLTemplate": "https://duckduckgo.com/ac/?q={searchTerms}&type=list"
+        },
+        {
+          "Name": "DuckDuckGo (Italian)",
+          "URLTemplate": "https://duckduckgo.com/?q={searchTerms}&kl=it-it",
+          "Method": "GET",
+          "Alias": "dit",
+          "IconURL": "https://duckduckgo.com/favicon.ico",
+          "SuggestURLTemplate": "https://duckduckgo.com/ac/?q={searchTerms}&type=list"
+        },
+        {
+          "Name": "DuckDuckGo (Spanish)",
+          "URLTemplate": "https://duckduckgo.com/?q={searchTerms}&kl=es-es",
+          "Method": "GET",
+          "Alias": "des",
+          "IconURL": "https://duckduckgo.com/favicon.ico",
+          "SuggestURLTemplate": "https://duckduckgo.com/ac/?q={searchTerms}&type=list"
+        },
+        {
+          "Name": "Arch Linux AUR",
+          "URLTemplate": "https://aur.archlinux.org/packages?K={searchTerms}",
+          "Method": "GET",
+          "Alias": "aur",
+          "IconURL": "https://aur.archlinux.org/static/images/favicon.ico"
+        },
+        {
+          "Name": "Fedora Packages",
+          "URLTemplate": "https://packages.fedoraproject.org/search?query={searchTerms}",
+          "Method": "GET",
+          "Alias": "fed",
+          "IconURL": "https://packages.fedoraproject.org/favicon.ico"
+        },
+        {
+          "Name": "GitLab",
+          "URLTemplate": "https://gitlab.com/search?search={searchTerms}",
+          "Method": "GET",
+          "Alias": "gl",
+          "IconURL": "https://gitlab.com/favicon.ico"
+        },
+        {
+          "Name": "Google Maps",
+          "URLTemplate": "https://www.google.com/maps/search/{searchTerms}",
+          "Method": "GET",
+          "Alias": "gm",
+          "IconURL": "https://www.google.com/images/branding/product/ico/maps15_bnuw3a_32dp.ico"
+        },
+        {
+          "Name": "Void Linux Packages",
+          "URLTemplate": "https://voidlinux.org/packages/?arch=x86_64&q={searchTerms}",
+          "Method": "GET",
+          "Alias": "void",
+          "IconURL": "https://voidlinux.org/favicon.ico"
+        },
+        {
+          "Name": "Cambridge Dictionary",
+          "URLTemplate": "https://dictionary.cambridge.org/search/english/direct/?q={searchTerms}",
+          "Method": "GET",
+          "Alias": "cam",
+          "IconURL": "https://dictionary.cambridge.org/favicon.ico"
+        },
+        {
+          "Name": "Collins Dictionary",
+          "URLTemplate": "https://www.collinsdictionary.com/search/?dictCode=english&q={searchTerms}",
+          "Method": "GET",
+          "Alias": "col",
+          "IconURL": "https://www.collinsdictionary.com/favicon.ico"
+        },
+        {
+          "Name": "Dicio",
+          "URLTemplate": "https://www.dicio.com.br/pesquisa.php?q={searchTerms}",
+          "Method": "GET",
+          "Alias": "dicio",
+          "IconURL": "https://www.dicio.com.br/favicon.ico"
+        },
+        {
+          "Name": "dict.cc",
+          "URLTemplate": "https://www.dict.cc/?s={searchTerms}",
+          "Method": "GET",
+          "Alias": "dcc",
+          "IconURL": "https://www.dict.cc/favicon.ico"
+        },
+        {
+          "Name": "DLE (RAE)",
+          "URLTemplate": "https://dle.rae.es/{searchTerms}",
+          "Method": "GET",
+          "Alias": "rae",
+          "IconURL": "https://dle.rae.es/favicon.ico"
+        },
+        {
+          "Name": "Duden",
+          "URLTemplate": "https://www.duden.de/suchen/dudenonline/{searchTerms}",
+          "Method": "GET",
+          "Alias": "duden",
+          "IconURL": "https://www.duden.de/favicon.ico"
+        },
+        {
+          "Name": "Langenscheidt (German-English)",
+          "URLTemplate": "https://en.langenscheidt.com/german-english/{searchTerms}",
+          "Method": "GET",
+          "Alias": "lang",
+          "IconURL": "https://en.langenscheidt.com/favicon.ico"
+        },
+        {
+          "Name": "Larousse (French)",
+          "URLTemplate": "https://www.larousse.fr/dictionnaires/francais/{searchTerms}",
+          "Method": "GET",
+          "Alias": "lar",
+          "IconURL": "https://www.larousse.fr/favicon.ico"
+        },
+        {
+          "Name": "Le Petit Robert",
+          "URLTemplate": "https://petitrobert.lerobert.com/?forme={searchTerms}",
+          "Method": "GET",
+          "Alias": "rob",
+          "IconURL": "https://petitrobert.lerobert.com/favicon.ico"
+        },
+        {
+          "Name": "LEO (English-German)",
+          "URLTemplate": "https://dict.leo.org/englisch-deutsch/{searchTerms}",
+          "Method": "GET",
+          "Alias": "leo",
+          "IconURL": "https://dict.leo.org/favicon.ico"
+        },
+        {
+          "Name": "Linguee (English-Portuguese)",
+          "URLTemplate": "https://www.linguee.com/english-portuguese/search?source=auto&query={searchTerms}",
+          "Method": "GET",
+          "Alias": "ling",
+          "IconURL": "https://www.linguee.com/favicon.ico"
+        },
+        {
+          "Name": "Merriam-Webster",
+          "URLTemplate": "https://www.merriam-webster.com/dictionary/{searchTerms}",
+          "Method": "GET",
+          "Alias": "mw",
+          "IconURL": "https://www.merriam-webster.com/favicon.ico"
+        },
+        {
+          "Name": "MijnWoordenboek (English-Dutch)",
+          "URLTemplate": "https://www.mijnwoordenboek.nl/vertaal/EN/NL/{searchTerms}",
+          "Method": "GET",
+          "Alias": "mwb",
+          "IconURL": "https://www.mijnwoordenboek.nl/favicon.ico"
+        },
+        {
+          "Name": "Oxford Learner's Dictionaries",
+          "URLTemplate": "https://www.oxfordlearnersdictionaries.com/search/english/?q={searchTerms}",
+          "Method": "GET",
+          "Alias": "ox",
+          "IconURL": "https://www.oxfordlearnersdictionaries.com/favicon.ico"
+        },
+        {
+          "Name": "PONS (English-Portuguese)",
+          "URLTemplate": "https://en.pons.com/translate?q={searchTerms}&l=enpt&in=&lf=en",
+          "Method": "GET",
+          "Alias": "pons",
+          "IconURL": "https://en.pons.com/favicon.ico"
+        },
+        {
+          "Name": "Priberam",
+          "URLTemplate": "https://dicionario.priberam.org/{searchTerms}",
+          "Method": "GET",
+          "Alias": "pri",
+          "IconURL": "https://dicionario.priberam.org/favicon.ico"
+        },
+        {
+          "Name": "Reverso (English-Portuguese)",
+          "URLTemplate": "https://dictionary.reverso.net/english-portuguese/{searchTerms}",
+          "Method": "GET",
+          "Alias": "rev",
+          "IconURL": "https://dictionary.reverso.net/favicon.ico"
+        },
+        {
+          "Name": "SpanishDict",
+          "URLTemplate": "https://www.spanishdict.com/translate/{searchTerms}",
+          "Method": "GET",
+          "Alias": "sd",
+          "IconURL": "https://www.spanishdict.com/favicon.ico"
+        },
+        {
+          "Name": "Treccani (vocabolario)",
+          "URLTemplate": "https://www.treccani.it/vocabolario/ricerca/{searchTerms}/",
+          "Method": "GET",
+          "Alias": "tre",
+          "IconURL": "https://www.treccani.it/favicon.ico"
+        },
+        {
+          "Name": "WordReference (English-Portuguese)",
+          "URLTemplate": "https://www.wordreference.com/enpt/{searchTerms}",
+          "Method": "GET",
+          "Alias": "wrenpt",
+          "IconURL": "https://www.wordreference.com/favicon.ico"
+        },
+        {
+          "Name": "WordReference (Portuguese-English)",
+          "URLTemplate": "https://www.wordreference.com/pten/{searchTerms}",
+          "Method": "GET",
+          "Alias": "wrpten",
+          "IconURL": "https://www.wordreference.com/favicon.ico"
+        },
+        {
+          "Name": "WordReference (English-French)",
+          "URLTemplate": "https://www.wordreference.com/enfr/{searchTerms}",
+          "Method": "GET",
+          "Alias": "wrenfr",
+          "IconURL": "https://www.wordreference.com/favicon.ico"
+        },
+        {
+          "Name": "WordReference (French-English)",
+          "URLTemplate": "https://www.wordreference.com/fren/{searchTerms}",
+          "Method": "GET",
+          "Alias": "wrfren",
+          "IconURL": "https://www.wordreference.com/favicon.ico"
+        },
+        {
+          "Name": "WordReference (English-Italian)",
+          "URLTemplate": "https://www.wordreference.com/enit/{searchTerms}",
+          "Method": "GET",
+          "Alias": "wrenit",
+          "IconURL": "https://www.wordreference.com/favicon.ico"
+        },
+        {
+          "Name": "WordReference (Italian-English)",
+          "URLTemplate": "https://www.wordreference.com/iten/{searchTerms}",
+          "Method": "GET",
+          "Alias": "writen",
+          "IconURL": "https://www.wordreference.com/favicon.ico"
+        },
+        {
+          "Name": "WordReference (English-Spanish)",
+          "URLTemplate": "https://www.wordreference.com/enes/{searchTerms}",
+          "Method": "GET",
+          "Alias": "wrenes",
+          "IconURL": "https://www.wordreference.com/favicon.ico"
+        },
+        {
+          "Name": "WordReference (Spanish-English)",
+          "URLTemplate": "https://www.wordreference.com/esen/{searchTerms}",
+          "Method": "GET",
+          "Alias": "wresen",
+          "IconURL": "https://www.wordreference.com/favicon.ico"
+        }
+      ]
+    }
+  }
+}

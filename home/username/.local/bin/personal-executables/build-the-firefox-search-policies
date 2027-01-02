@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+
+# Building the policy file of Firefox that adds the custom search engines
+#
+# Usage
+#   build-the-firefox-search-policies SEARCH_ENGINES.yml OUTPUT.json
+#   build-the-firefox-search-policies SEARCH_ENGINES.yml --check
+#
+# The output is `{"policies": {"SearchEngines": {"Add": [...]}}}`; install it as `/etc/firefox/policies/policies.json`
+# An existing output file keeps its other policies, and only `SearchEngines.Add` is replaced
+# `--check` writes nothing; it verifies the names, the aliases and the `{searchTerms}` placeholder
+# Requires: python3 and PyYAML
+#
+# Not verified
+#   The result was never loaded by a real Firefox; after the installation open `about:policies` and check «SearchEngines»
+
+import argparse
+import json
+import os
+import re
+import sys
+
+import yaml
+
+
+def expand(engine):
+  # Replacing `<key>` in the text fields with the values of each item
+  items = engine.get("items") or [{}]
+  result = []
+
+  for item in items:
+    entry = {}
+
+    for key, value in engine.items():
+      if key == "items":
+        continue
+
+      if isinstance(value, str):
+        value = re.sub(r"<(\w+)>", lambda match: str(item[match.group(1)]), value)
+
+      entry[key] = value
+
+    result.append(entry)
+
+  return result
+
+
+def to_policy(entry):
+  policy = {"Name": entry["name"], "URLTemplate": entry["url"], "Method": "GET", "Alias": entry["alias"]}
+
+  if entry.get("icon"):
+    policy["IconURL"] = entry["icon"]
+
+  if entry.get("suggest"):
+    policy["SuggestURLTemplate"] = entry["suggest"]
+
+  return policy
+
+
+def check(entries):
+  problems = []
+  names = {}
+  aliases = {}
+
+  for entry in entries:
+    if "{searchTerms}" not in entry["url"]:
+      problems.append("no {searchTerms} in «" + entry["name"] + "»")
+
+    if not entry["url"].startswith("https://"):
+      problems.append("not https: «" + entry["name"] + "»")
+
+    if names.setdefault(entry["name"], entry["alias"]) != entry["alias"]:
+      problems.append("duplicated name «" + entry["name"] + "»")
+
+    if aliases.setdefault(entry["alias"], entry["name"]) != entry["name"]:
+      problems.append("alias «" + entry["alias"] + "» is used by «" + aliases[entry["alias"]] + "» and «" + entry["name"] + "»")
+
+    if re.search(r"[<>]", entry["name"] + entry["alias"] + entry["url"]):
+      problems.append("unreplaced placeholder in «" + entry["name"] + "»")
+
+  return problems
+
+
+def main():
+  parser = argparse.ArgumentParser(description="Building the Firefox policy file for the custom search engines")
+  parser.add_argument("source")
+  parser.add_argument("output", nargs="?")
+  parser.add_argument("--check", action="store_true")
+  arguments = parser.parse_args()
+
+  with open(arguments.source, encoding="utf-8") as handle:
+    document = yaml.safe_load(handle)
+
+  entries = [entry for engine in document["engines"] for entry in expand(engine)]
+  problems = check(entries)
+
+  for problem in problems:
+    print("Error: " + problem, file=sys.stderr)
+
+  if problems:
+    return 1
+
+  confirmed = sum(1 for entry in entries if entry.get("confirmed"))
+  print(str(len(entries)) + " engines, " + str(confirmed) + " confirmed, " + str(len(document.get("pending", []))) + " pending")
+
+  if arguments.check:
+    return 0
+
+  if not arguments.output:
+    parser.error("OUTPUT.json is required without --check")
+
+  policies = {"policies": {}}
+
+  if os.path.isfile(arguments.output):
+    with open(arguments.output, encoding="utf-8") as handle:
+      policies = json.load(handle)
+
+  policies.setdefault("policies", {}).setdefault("SearchEngines", {})["Add"] = [to_policy(entry) for entry in entries]
+
+  with open(arguments.output, "w", encoding="utf-8") as handle:
+    json.dump(policies, handle, ensure_ascii=False, indent=2)
+    handle.write("\n")
+
+  print("Written: " + arguments.output)
+  return 0
+
+
+if __name__ == "__main__":
+  sys.exit(main())
