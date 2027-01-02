@@ -1175,6 +1175,10 @@ entries:
     destination: ~/.local/bin/personal-executables/convert-neofetch-to-fastfetch
     kind: file
     source: home/username/.local/bin/personal-executables/convert-neofetch-to-fastfetch
+  local-bin-personal-executables-convert-the-chromium-bookmarks:
+    destination: ~/.local/bin/personal-executables/convert-the-chromium-bookmarks
+    kind: file
+    source: home/username/.local/bin/personal-executables/convert-the-chromium-bookmarks
   local-bin-personal-executables-convert-the-chromium-search-engines:
     destination: ~/.local/bin/personal-executables/convert-the-chromium-search-engines
     kind: file
@@ -2657,6 +2661,7 @@ profiles:
     - local-bin-personal-executables-compose-the-editor-profile
     - local-bin-personal-executables-compress-and-flatten-the-pdfs
     - local-bin-personal-executables-convert-neofetch-to-fastfetch
+    - local-bin-personal-executables-convert-the-chromium-bookmarks
     - local-bin-personal-executables-convert-the-chromium-search-engines
     - local-bin-personal-executables-convert-wikitext-to-md-and-html
     - local-bin-personal-executables-convert-yaml-to-hcl

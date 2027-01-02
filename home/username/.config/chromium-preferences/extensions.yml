@@ -1,0 +1,57 @@
+# Extensions of the former Microsoft Edge Dev profile, installed from the Edge Add-ons store; the settings inside each extension are not stored here
+version: 1
+extensions:
+- name: Advanced Font Settings
+  id: caclkomlalccbpcdllchkeecicepbmbm
+- name: AI Grammar Checker & Paraphraser – LanguageTool
+  id: hfjadhjooeceemgojogkhlppanjkbobc
+- name: Bitwarden Password Manager
+  id: nngceckbapebfimnlniiiahkandclblb
+- name: Canvas Dark Mode
+  id: jbfgmfpakhabhhpefblmehnadjjkadna
+- name: Colorpeek
+  id: bijmchgbjjmcmhldfpbamobldomjoioo
+- name: Country Flags & IP Whois
+  id: hmkmedgmocnmelekbdpogdpednpfjdne
+- name: CSS Peeper
+  id: mbnbehikldjhnfehhnaidhjhoofhpehk
+- name: Custom UserAgent String
+  id: lejiafennghcpgmbpiodgofeklkpahoe
+- name: Darktheme for google translate
+  id: nmcamjpjiefpjagnjmkedchjkmedadhc
+- name: 'DeepL: translate and write with AI'
+  id: fancfknaplihpclbhbpclnmmjcjanbaf
+- name: Emmet Re:view
+  id: epejoicbhllgiimigokgjdoijnpaphdp
+- name: I don't care about cookies
+  id: oholpbloipjbbhlhohaebmieiiieioal
+- name: JSON Beautifier and Editor
+  id: kpfjmbnldfjpgbglcdcmlkekajbcjlem
+- name: 'Just-One-Page-PDF: An awesome web page to PDF tool'
+  id: fgbhbfdgdlojklkbhdoilkdlomoilbpl
+- name: Lighthouse
+  id: blipmdconlkpinefehnmjammfjpmpbjk
+- name: Markdown Here
+  id: elifhakcjgalahccnjkneoccemfahfoa
+- name: 'Microsoft Editor: Spelling & Grammar Checker'
+  id: hokifickgkhplphjiodbggjmoafhignh
+- name: Microsoft Rewards
+  id: bnplfnhcidhhdapmblniehfaaompjlck
+- name: Mobile simulator - responsive testing tool
+  id: ckejmhbmlajgoklhgbapkiccekfoccmk
+- name: Responsive Viewer
+  id: inmopeiepgfljkpkidclfgbgbmfcennb
+- name: SingleFile
+  id: mpiodijhokgodhhofbcjdecpffjipkle
+- name: Site Palette
+  id: pekhihjiehdafocefoimckjpbkegknoh
+- name: Stylus (beta)
+  id: apmmpaebfobifelkijhaljbmpcgbjbdo
+- name: 'Tactiq: AI note taker for Google Meet, Zoom and MS Teams'
+  id: fggkaccpbmombhnjkjokndojfgagejfb
+- name: Tampermonkey
+  id: iikmkjmpaadaobahmlepeloendndfphd
+- name: TemPad Dev
+  id: lgoeakbaikpkihoiphamaeopmliaimpc
+- name: Video Download Helper
+  id: jmkaglaafmhbcpleggkmaliipiilhldn

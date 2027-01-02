@@ -20,6 +20,8 @@ sanitise:
   - [enterprise_profile_guid]
   - [edge_wallet]
   - [edge_rewards]
+  - [edge_cloud_messaging]
+  - [edge_copilot]
 
 nodes:
   # Opening the device toolbar with a responsive viewport
@@ -42,20 +44,20 @@ nodes:
       - { title: "Laptop 1440x900", width: 1440, height: 900, pixel-ratio: 2 }
       - { title: "Phone 375x559 (with browser)", width: 375, height: 559, pixel-ratio: 2, mobile: true }
 
-  # Keeping the order of the languages, which decides the language of the pages; none of these paths is tracked by a keyed hash
+  # Taking the languages of the former Edge Dev profile, which is the more complete one, and keeping their order, which decides the language of the pages; none of these paths is tracked by a keyed hash
   - path: [intl, accept_languages]
     mode: replace
-    value: "en-GB,en-US,en,pt"
+    value: "en-GB,en,en-US,en-NZ,pt-PT,it,es,fr"
 
   - path: [intl, selected_languages]
     mode: replace
-    value: "en-GB,en-US,en,pt"
+    value: "en-GB,en,en-US,en-NZ,pt-PT,it,es,fr"
 
   - path: [spellcheck, dictionaries]
     mode: replace
-    value: ["en-GB"]
+    value: ["en-GB", "it", "es", "en", "en-US", "fr"]
 
   # Not offering to translate the languages that are read
   - path: [translate_blocked_languages]
     mode: replace
-    value: ["en", "pt"]
+    value: ["en", "pt", "it", "es", "fr"]
