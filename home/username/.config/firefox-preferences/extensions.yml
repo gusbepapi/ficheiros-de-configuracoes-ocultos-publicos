@@ -1,0 +1,57 @@
+# Extensions of Firefox recorded in January 2027 from the profile of 2021 (`addons.json`) and the profile of 2026 (`extension-preferences.json`)
+# Only the identifier and the name are kept; the settings inside each extension were not stored, and the packages can be downloaded again from the add-ons site
+# `name` is present only where it was read from a package or is certain; an entry without a name must be recognised by its identifier
+version: 1
+extensions:
+  # Present in the profile of 2026
+  - { id: "{446900e4-71c2-419f-a6a7-df9c091e268b}", name: Bitwarden Password Manager, since: 2021 }
+  - { id: "uBlock0@raymondhill.net", name: uBlock Origin }
+  - { id: "firefox@tampermonkey.net", name: Tampermonkey }
+  - { id: "FirefoxColor@mozilla.com", name: Firefox Color }
+  - { id: "zotero@chnm.gmu.edu", name: Zotero Connector }
+  - { id: "markdown-here-webext@adam.pritchard", name: Markdown Here }
+  - { id: "French-GC@grammalecte.net", name: Grammalecte }
+  - { id: "ai-chat-exporter@pinguarmy.github.io" }
+  - { id: "claude-track-export@jed.fan21" }
+  - { id: "claude-usage-monitor@digitaladvanced.solutions" }
+  - { id: "claude-width@lparobek.dev" }
+  - { id: "datetoday@stefanvd.net" }
+  - { id: "magnolia@12.34" }
+  - { id: "jid1-KKzOGWgsW3Ao4Q@jetpack" }
+  - { id: "jid1-NI2sWc3cvsAJsg@jetpack" }
+  - { id: "jid1-tfBgelm3d4bLkQ@jetpack" }
+  - { id: "{159468f6-fd52-48e0-a790-5fc68b7a1cdd}" }
+  - { id: "{25798758-c184-470a-bb5b-9fa76a09d9b5}" }
+  - { id: "{531906d3-e22f-4a6c-a102-8057b88a1a63}" }
+  - { id: "{7a7a4a92-a2a0-41d1-9fd7-1e92480d612d}" }
+  - { id: "{802a552e-13d1-4683-a40a-1e5325fba4bb}" }
+  - { id: "{861a3982-bb3b-49c6-bc17-4f50de104da1}" }
+  - { id: "{9616baea-74a5-422d-bbcb-394fcd751bb8}" }
+  - { id: "{cf7799c8-d878-41ff-8005-167bee7ab3d6}" }
+  - { id: "{f3ee08f8-d4d8-4095-8096-4bb784d082f9}" }
+
+  # Present in the profile of 2021 only
+  - { id: "{3c078156-979c-498b-8990-85f7987dd929}", name: Sidebery }
+  - { id: "bookmarksorganizer@agenedia.com", name: Bookmarks Organizer }
+  - { id: "sort-bookmarks@heftig", name: Sort Bookmarks }
+  - { id: "favicon-customizer@muffinresearch.co.uk", name: Favicon Customizer }
+  - { id: "favioli@bpev.me", name: Favioli }
+  - { id: "dark-mode-website-switcher@rugk.github.io", name: Dark Mode Website Switcher }
+  - { id: "{ea6ccf94-00c4-4972-a28a-b9d3572b6131}", name: Locale Switcher }
+  - { id: "{10c94b5b-9a63-4ae0-8c48-0c7f5f85de25}", name: Automatic Spell Checking Language Selection }
+  - { id: "{0fb022fc-3f93-42d8-9789-100037ae1801}", name: Copy image as Base64 }
+  - { id: "{7acc3412-474c-4182-afc6-b586b526510f}", name: Copy Image as Base64 Data URL }
+  - { id: "chrome-gnome-shell@gnome.org", name: GNOME Shell integration }
+  - { id: "plasma-browser-integration@kde.org", name: Plasma Integration }
+  - { name: Universal Bypass }
+
+dictionaries:
+  - { id: "marcoagpinto@mail.telepac.pt", name: British English Dictionary (Marco Pinto) }
+  - { id: "fr-dicollecte@dictionaries.addons.mozilla.org", name: Dictionnaire français }
+  - { id: "it-IT@dictionaries.addons.mozilla.org", name: Dizionario italiano }
+  - { id: "nl-NL@dictionaries.addons.mozilla.org", name: Woordenboek Nederlands }
+  - { id: "ka-GE@dictionaries.addons.mozilla.org", name: ქართული ორთოგრაფიული ლექსიკონი }
+  - { id: "mi@dictionaries.addons.mozilla.org", name: Te Papakupu Māori }
+
+# Installed as `langpack-<code>@firefox.mozilla.org`
+languagePacks: [ca, de, el, en-GB, es-AR, es-ES, fr, it, ja, ka, nl, pt-BR, pt-PT, ro, uk]

@@ -211,6 +211,10 @@ entries:
     destination: ~/.config/filetypesrc
     kind: file
     source: home/username/.config/filetypesrc
+  config-firefox-preferences:
+    destination: ~/.config/firefox-preferences
+    kind: dir
+    source: home/username/.config/firefox-preferences
   config-firefox-search-engines:
     destination: ~/.config/firefox-search-engines
     kind: dir
@@ -2436,6 +2440,7 @@ profiles:
     - config-fcitx5
     - config-filelightrc
     - config-filetypesrc
+    - config-firefox-preferences
     - config-firefox-search-engines
     - config-fish
     - config-fisher
